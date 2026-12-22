@@ -1,0 +1,77 @@
+committeeRank,seed,conferenceChampion,id,season,school,conference,SOR,efficiency,win_loss_percentage
+1.0,1,True,333,2014,Alabama,SEC,2,87.324,92.31
+2.0,2,True,2483,2014,Oregon,Pac-12,5,88.741,92.31
+3.0,3,True,52,2014,Florida State,ACC,3,74.8,100.0
+4.0,4,True,194,2014,Ohio State,Big Ten,1,87.474,92.31
+1.0,1,True,228,2015,Clemson,ACC,2,86.336,100.0
+2.0,2,True,333,2015,Alabama,SEC,1,89.982,92.31
+3.0,3,True,127,2015,Michigan State,Big Ten,6,72.6,92.31
+4.0,4,True,201,2015,Oklahoma,Big 12,3,84.773,91.67
+1.0,1,True,333,2016,Alabama,SEC,1,93.495,100.0
+2.0,2,True,228,2016,Clemson,ACC,2,87.077,92.31
+3.0,3,False,194,2016,Ohio State,Big Ten,3,85.216,91.67
+4.0,4,True,264,2016,Washington,Pac-12,5,89.335,92.31
+1.0,1,True,228,2017,Clemson,ACC,3,89.013,92.31
+2.0,2,True,201,2017,Oklahoma,Big 12,4,85.889,92.31
+3.0,3,True,61,2017,Georgia,SEC,2,91.567,92.31
+4.0,4,False,333,2017,Alabama,SEC,1,92.784,91.67
+1.0,1,True,333,2018,Alabama,SEC,2,96.864,100.0
+2.0,2,True,228,2018,Clemson,ACC,1,90.839,100.0
+3.0,3,False,87,2018,Notre Dame,FBS Independents,4,81.858,100.0
+4.0,4,True,201,2018,Oklahoma,Big 12,5,83.298,92.31
+1.0,1,True,99,2019,LSU,SEC,1,95.206,100.0
+2.0,2,True,194,2019,Ohio State,Big Ten,2,96.561,100.0
+3.0,3,True,228,2019,Clemson,ACC,3,94.51,100.0
+4.0,4,True,201,2019,Oklahoma,Big 12,9,82.365,92.31
+1.0,1,True,333,2020,Alabama,SEC,1,96.399,100.0
+2.0,2,True,228,2020,Clemson,ACC,6,88.339,90.91
+3.0,3,True,194,2020,Ohio State,Big Ten,2,91.066,100.0
+4.0,4,False,87,2020,Notre Dame,ACC,4,77.26,90.91
+1.0,1,True,333,2021,Alabama,SEC,2,88.111,92.31
+2.0,2,True,130,2021,Michigan,Big Ten,3,84.344,92.31
+3.0,3,False,61,2021,Georgia,SEC,1,95.683,92.31
+4.0,4,True,2132,2021,Cincinnati,American Athletic,6,82.123,100.0
+1.0,1,True,61,2022,Georgia,SEC,1,93.511,100.0
+2.0,2,True,130,2022,Michigan,Big Ten,3,85.085,100.0
+3.0,3,False,2628,2022,TCU,Big 12,2,80.5,92.31
+4.0,4,False,194,2022,Ohio State,Big Ten,6,88.337,91.67
+1.0,1,True,130,2023,Michigan,Big Ten,2,94.395,100.0
+2.0,2,True,264,2023,Washington,Pac-12,1,82.666,100.0
+3.0,3,True,251,2023,Texas,Big 12,5,86.583,92.31
+4.0,4,True,333,2023,Alabama,SEC,4,84.968,92.31
+1.0,1,True,2483,2024,Oregon,Big Ten,1,85.854,100.0
+2.0,2,True,61,2024,Georgia,SEC,2,82.861,84.61999999999999
+9.0,3,True,68,2024,Boise State,Mountain West,10,75.687,92.31
+12.0,4,True,9,2024,Arizona State,Big 12,13,78.233,84.61999999999999
+3.0,5,False,251,2024,Texas,SEC,3,88.25,84.61999999999999
+4.0,6,False,213,2024,Penn State,Big Ten,5,81.11,84.61999999999999
+5.0,7,False,87,2024,Notre Dame,FBS Independents,4,88.314,91.67
+6.0,8,False,194,2024,Ohio State,Big Ten,6,87.333,83.33
+7.0,9,False,2633,2024,Tennessee,SEC,7,83.706,83.33
+8.0,10,False,84,2024,Indiana,Big Ten,8,83.71,91.67
+10.0,11,False,2567,2024,SMU,ACC,15,78.712,84.61999999999999
+16.0,12,True,228,2024,Clemson,ACC,21,79.193,76.92
+1.0,1,True,84,2025,Indiana,Big Ten,1,95.162,100.0
+2.0,2,False,194,2025,Ohio State,Big Ten,4,92.368,92.31
+3.0,3,True,61,2025,Georgia,SEC,5,83.305,92.31
+4.0,4,True,2641,2025,Texas Tech,Big 12,11,91.349,92.31
+5.0,5,False,2483,2025,Oregon,Big Ten,2,91.153,91.67
+6.0,6,False,145,2025,Ole Miss,SEC,6,79.58,91.67
+7.0,7,False,245,2025,Texas A&M,SEC,7,80.58,91.67
+8.0,8,False,201,2025,Oklahoma,SEC,12,78.901,83.33
+9.0,9,False,333,2025,Alabama,SEC,9,80.557,76.92
+10.0,10,False,2390,2025,Miami,ACC,3,86.42,83.33
+20.0,11,True,2655,2025,Tulane,American Athletic,22,62.994,84.61999999999999
+24.0,12,True,256,2025,James Madison,Sun Belt,21,68.089,92.31
+1.0,1,True,61,2026,Georgia,SEC,2,93.944,92.31
+2.0,2,True,254,2026,Utah,Big 12,1,83.462,100.0
+3.0,3,False,87,2026,Notre Dame,FBS Independents,5,91.52,91.67
+4.0,4,True,154,2026,Wake Forest,ACC,3,87.596,92.31
+5.0,5,False,251,2026,Texas,SEC,4,84.91,76.92
+6.0,6,False,2633,2026,Tennessee,SEC,7,82.477,83.33
+7.0,7,False,2390,2026,Miami,ACC,6,85.082,84.61999999999999
+8.0,8,False,252,2026,BYU,Big 12,8,79.178,83.33
+9.0,9,True,84,2026,Indiana,Big Ten,9,81.214,84.61999999999999
+10.0,10,False,2641,2026,Texas Tech,Big 12,11,74.701,84.61999999999999
+11.0,11,False,2294,2026,Iowa,Big Ten,10,81.019,83.33
+,12,True,68,2026,Boise State,Pac-12,27,66.019,84.61999999999999

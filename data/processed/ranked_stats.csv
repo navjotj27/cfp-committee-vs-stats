@@ -1,0 +1,877 @@
+rank,teamId,school,season,poll,conference,SOR,fpi_rank,SOS,efficiency,win_loss_percentage,wins_against_t30
+1,30,USC,2005,AP Top 25,Pac-10,2,2,1,94.112,100.0,5
+2,251,Texas,2005,AP Top 25,Big 12,1,1,25,94.784,100.0,3
+3,99,LSU,2005,AP Top 25,SEC,7,6,26,76.916,83.33,4
+4,213,Penn State,2005,AP Top 25,Big Ten,3,5,21,83.663,90.91,5
+5,259,Virginia Tech,2005,AP Top 25,ACC,9,4,35,83.208,83.33,2
+6,194,Ohio State,2005,AP Top 25,Big Ten,4,3,12,86.865,81.82000000000001,4
+7,87,Notre Dame,2005,AP Top 25,FBS Independents,12,50,8,80.864,81.82000000000001,2
+8,2483,Oregon,2005,AP Top 25,Pac-10,6,13,10,77.796,90.91,3
+9,2,Auburn,2005,AP Top 25,SEC,18,9,61,77.668,81.82000000000001,2
+10,2390,Miami,2005,AP Top 25,ACC,16,11,45,79.606,81.82000000000001,2
+11,26,UCLA,2005,AP Top 25,Pac-10,8,25,19,69.353,81.82000000000001,3
+12,277,West Virginia,2005,AP Top 25,Big East,5,21,60,76.974,90.91,1
+13,61,Georgia,2005,AP Top 25,SEC,14,7,30,78.205,83.33,1
+14,333,Alabama,2005,AP Top 25,SEC,10,16,49,71.044,81.82000000000001,1
+15,2628,TCU,2005,AP Top 25,Mountain West,11,34,71,69.019,90.91,1
+16,97,Louisville,2005,AP Top 25,Big East,26,8,69,76.277,81.82000000000001,0
+17,57,Florida,2005,AP Top 25,SEC,15,15,29,76.871,72.72999999999999,2
+18,2641,Texas Tech,2005,AP Top 25,Big 12,20,12,66,73.409,81.82000000000001,1
+19,103,Boston College,2005,AP Top 25,ACC,17,22,31,69.819,72.72999999999999,1
+20,130,Michigan,2005,AP Top 25,Big Ten,22,14,7,71.884,63.63999999999999,3
+21,275,Wisconsin,2005,AP Top 25,Big Ten,13,24,40,72.037,75.0,3
+22,52,Florida State,2005,AP Top 25,ACC,23,23,23,65.876,66.67,3
+22,228,Clemson,2005,AP Top 25,ACC,27,27,33,68.907,63.63999999999999,1
+23,278,Fresno State,2005,AP Top 25,Western Athletic,57,28,91,68.41,66.67,0
+24,59,Georgia Tech,2005,AP Top 25,ACC,28,40,13,60.944,63.63999999999999,3
+25,2294,Iowa,2005,AP Top 25,Big Ten,31,17,36,73.963,63.63999999999999,3
+1,194,Ohio State,2006,AP Top 25,Big Ten,2,1,20,89.565,100.0,3
+2,30,USC,2006,AP Top 25,Pac-10,3,2,1,86.36,83.33,4
+3,130,Michigan,2006,AP Top 25,Big Ten,5,7,13,80.983,91.67,2
+4,57,Florida,2006,AP Top 25,SEC,1,6,9,84.64,92.31,4
+5,99,LSU,2006,AP Top 25,SEC,9,3,50,84.97,83.33,2
+6,97,Louisville,2006,AP Top 25,Big East,6,5,55,83.951,91.67,1
+7,275,Wisconsin,2006,AP Top 25,Big Ten,7,19,73,75.407,91.67,1
+8,201,Oklahoma,2006,AP Top 25,Big 12,10,11,16,78.569,84.61999999999999,4
+8,8,Arkansas,2006,AP Top 25,SEC,18,14,19,72.184,76.92,3
+10,68,Boise State,2006,AP Top 25,Western Athletic,4,20,93,80.538,100.0,1
+11,2,Auburn,2006,AP Top 25,SEC,8,12,31,70.205,83.33,3
+12,87,Notre Dame,2006,AP Top 25,FBS Independents,13,50,18,72.304,83.33,1
+13,164,Rutgers,2006,AP Top 25,Big East,12,21,59,80.089,83.33,1
+14,259,Virginia Tech,2006,AP Top 25,ACC,23,18,63,75.405,83.33,1
+15,277,West Virginia,2006,AP Top 25,Big East,14,10,62,78.559,83.33,1
+16,154,Wake Forest,2006,AP Top 25,ACC,19,44,46,63.43,84.61999999999999,1
+17,251,Texas,2006,AP Top 25,Big 12,15,4,40,77.366,75.0,3
+17,2633,Tennessee,2006,AP Top 25,SEC,20,15,7,73.18,75.0,2
+19,158,Nebraska,2006,AP Top 25,Big 12,27,13,32,69.26,69.23,2
+20,252,BYU,2006,AP Top 25,Mountain West,16,9,70,86.088,83.33,1
+21,25,California,2006,AP Top 25,Pac-10,11,8,8,81.949,75.0,1
+22,245,Texas A&M,2006,AP Top 25,Big 12,25,30,48,64.584,75.0,2
+23,59,Georgia Tech,2006,AP Top 25,ACC,34,41,51,65.065,69.23,1
+24,62,Hawai'i,2006,AP Top 25,Western Athletic,32,26,108,74.411,76.92,0
+25,103,Boston College,2006,AP Top 25,ACC,21,24,42,71.273,75.0,3
+1,142,Missouri,2007,AP Top 25,Big 12,1,6,23,81.756,84.61999999999999,2
+2,277,West Virginia,2007,AP Top 25,Big East,7,4,45,84.234,83.33,1
+3,194,Ohio State,2007,AP Top 25,Big Ten,6,8,46,82.298,91.67,3
+4,61,Georgia,2007,AP Top 25,SEC,5,13,13,74.479,83.33,4
+5,99,LSU,2007,AP Top 25,SEC,3,3,15,80.849,84.61999999999999,5
+6,259,Virginia Tech,2007,AP Top 25,ACC,10,10,42,75.029,84.61999999999999,1
+7,2305,Kansas,2007,AP Top 25,Big 12,2,9,71,82.691,91.67,1
+8,30,USC,2007,AP Top 25,Pac-10,4,2,19,83.916,83.33,3
+9,201,Oklahoma,2007,AP Top 25,Big 12,8,1,38,82.501,84.61999999999999,4
+10,57,Florida,2007,AP Top 25,SEC,19,5,16,82.556,75.0,3
+11,62,Hawai'i,2007,AP Top 25,Western Athletic,16,39,112,64.942,100.0,1
+12,103,Boston College,2007,AP Top 25,ACC,14,32,49,67.492,76.92,2
+13,9,Arizona State,2007,AP Top 25,Pac-10,9,16,12,71.323,83.33,2
+14,2633,Tennessee,2007,AP Top 25,SEC,11,20,10,68.014,69.23,4
+15,356,Illinois,2007,AP Top 25,Big Ten,22,35,39,67.708,75.0,3
+16,228,Clemson,2007,AP Top 25,ACC,30,12,53,72.333,75.0,1
+17,251,Texas,2007,AP Top 25,Big 12,13,11,41,70.972,75.0,2
+18,2483,Oregon,2007,AP Top 25,Pac-10,17,7,3,77.651,66.67,3
+19,275,Wisconsin,2007,AP Top 25,Big Ten,26,28,56,63.448,75.0,1
+20,2132,Cincinnati,2007,AP Top 25,Big East,21,19,63,72.755,75.0,1
+21,252,BYU,2007,AP Top 25,Mountain West,15,22,60,72.048,83.33,0
+22,258,Virginia,2007,AP Top 25,ACC,32,41,50,58.556,75.0,0
+23,2,Auburn,2007,AP Top 25,SEC,18,18,31,67.944,66.67,2
+24,68,Boise State,2007,AP Top 25,Western Athletic,43,23,110,64.379,83.33,0
+25,58,South Florida,2007,AP Top 25,Big East,23,17,34,72.065,75.0,2
+1,333,Alabama,2008,AP Top 25,SEC,6,9,28,83.263,92.31,4
+2,57,Florida,2008,AP Top 25,SEC,2,1,9,95.412,92.31,4
+3,251,Texas,2008,AP Top 25,Big 12,1,4,17,90.466,91.67,4
+4,201,Oklahoma,2008,AP Top 25,Big 12,4,3,2,93.802,92.31,5
+5,30,USC,2008,AP Top 25,Pac-10,3,2,7,93.078,91.67,4
+6,213,Penn State,2008,AP Top 25,Big Ten,8,5,40,88.53,91.67,2
+7,254,Utah,2008,AP Top 25,Mountain West,5,12,74,78.112,100.0,3
+8,2641,Texas Tech,2008,AP Top 25,Big 12,7,7,34,78.686,91.67,3
+9,68,Boise State,2008,AP Top 25,Western Athletic,11,16,115,81.648,100.0,1
+10,194,Ohio State,2008,AP Top 25,Big Ten,9,6,24,79.632,83.33,0
+11,2628,TCU,2008,AP Top 25,Mountain West,12,11,77,81.068,83.33,1
+12,2050,Ball State,2008,AP Top 25,Mid-American,31,47,120,66.686,92.31,0
+13,2132,Cincinnati,2008,AP Top 25,Big East,16,39,63,64.366,84.61999999999999,2
+14,197,Oklahoma State,2008,AP Top 25,Big 12,15,15,43,79.288,75.0,1
+15,59,Georgia Tech,2008,AP Top 25,ACC,22,51,33,61.208,75.0,3
+16,2483,Oregon,2008,AP Top 25,Pac-10,10,8,20,76.263,75.0,2
+17,61,Georgia,2008,AP Top 25,SEC,13,14,11,71.105,75.0,1
+18,103,Boston College,2008,AP Top 25,ACC,34,35,48,61.223,69.23,2
+19,142,Missouri,2008,AP Top 25,Big 12,18,10,32,77.012,69.23,0
+20,252,BYU,2008,AP Top 25,Mountain West,26,27,85,64.214,83.33,0
+21,127,Michigan State,2008,AP Top 25,Big Ten,17,34,18,61.459,75.0,1
+22,145,Ole Miss,2008,AP Top 25,SEC,19,20,42,76.12,66.67,2
+23,221,Pittsburgh,2008,AP Top 25,Big East,24,31,25,62.508,75.0,3
+24,77,Northwestern,2008,AP Top 25,Big Ten,29,45,60,60.635,75.0,1
+25,204,Oregon State,2008,AP Top 25,Pac-10,14,21,4,70.738,66.67,3
+1,333,Alabama,2009,AP Top 25,SEC,1,3,5,89.327,100.0,7
+2,251,Texas,2009,AP Top 25,Big 12,3,2,29,86.247,100.0,4
+3,2628,TCU,2009,AP Top 25,Mountain West,6,6,75,85.281,100.0,2
+4,2132,Cincinnati,2009,AP Top 25,Big East,5,22,59,77.123,100.0,1
+5,57,Florida,2009,AP Top 25,SEC,2,1,20,89.113,92.31,4
+6,68,Boise State,2009,AP Top 25,Western Athletic,4,10,95,82.932,100.0,1
+7,2483,Oregon,2009,AP Top 25,Pac-10,10,9,7,74.671,83.33,2
+8,194,Ohio State,2009,AP Top 25,Big Ten,9,7,50,79.129,83.33,3
+9,59,Georgia Tech,2009,AP Top 25,ACC,8,14,6,75.159,84.61999999999999,3
+10,2294,Iowa,2009,AP Top 25,Big Ten,7,23,37,67.249,83.33,2
+11,213,Penn State,2009,AP Top 25,Big Ten,12,8,64,76.829,83.33,0
+12,259,Virginia Tech,2009,AP Top 25,ACC,11,5,17,80.847,75.0,2
+13,99,LSU,2009,AP Top 25,SEC,13,12,16,73.604,75.0,3
+14,2390,Miami,2009,AP Top 25,ACC,16,18,9,70.125,75.0,2
+15,252,BYU,2009,AP Top 25,Mountain West,14,27,73,68.624,83.33,1
+16,204,Oregon State,2009,AP Top 25,Pac-10,35,34,28,66.983,66.67,2
+17,221,Pittsburgh,2009,AP Top 25,Big East,23,19,57,73.667,75.0,0
+18,277,West Virginia,2009,AP Top 25,Big East,31,37,54,61.569,75.0,1
+19,24,Stanford,2009,AP Top 25,Pac-10,32,21,18,69.725,66.67,2
+20,158,Nebraska,2009,AP Top 25,Big 12,15,11,34,77.363,69.23,1
+21,197,Oklahoma State,2009,AP Top 25,Big 12,18,28,33,63.725,75.0,2
+22,12,Arizona,2009,AP Top 25,Pac-10,28,32,12,67.335,66.67,2
+23,254,Utah,2009,AP Top 25,Mountain West,25,39,82,64.401,75.0,0
+24,275,Wisconsin,2009,AP Top 25,Big Ten,22,30,62,69.857,75.0,0
+25,2117,Central Michigan,2009,AP Top 25,Mid-American,21,46,101,68.369,84.61999999999999,0
+1,2,Auburn,2010,AP Top 25,SEC,1,7,7,84.043,100.0,7
+2,2483,Oregon,2010,AP Top 25,Pac-10,3,1,24,87.203,100.0,3
+3,2628,TCU,2010,AP Top 25,Mountain West,4,5,79,88.128,100.0,0
+4,275,Wisconsin,2010,AP Top 25,Big Ten,13,11,72,80.449,91.67,2
+5,24,Stanford,2010,AP Top 25,Pac-10,2,6,17,91.356,91.67,2
+6,194,Ohio State,2010,AP Top 25,Big Ten,6,4,59,88.92,91.67,2
+7,127,Michigan State,2010,AP Top 25,Big Ten,12,39,54,64.145,91.67,1
+8,8,Arkansas,2010,AP Top 25,SEC,8,9,14,80.568,83.33,5
+9,201,Oklahoma,2010,AP Top 25,Big 12,7,8,18,79.863,84.61999999999999,3
+10,68,Boise State,2010,AP Top 25,Western Athletic,11,2,84,92.645,91.67,1
+11,99,LSU,2010,AP Top 25,SEC,5,14,11,77.072,83.33,4
+12,259,Virginia Tech,2010,AP Top 25,ACC,14,10,37,80.007,84.61999999999999,3
+13,2440,Nevada,2010,AP Top 25,Western Athletic,10,27,91,74.217,92.31,1
+14,142,Missouri,2010,AP Top 25,Big 12,18,16,43,77.087,83.33,2
+15,333,Alabama,2010,AP Top 25,SEC,9,3,10,89.848,75.0,3
+16,197,Oklahoma State,2010,AP Top 25,Big 12,15,12,47,76.708,83.33,1
+17,158,Nebraska,2010,AP Top 25,Big 12,22,18,49,75.643,76.92,2
+18,245,Texas A&M,2010,AP Top 25,Big 12,21,19,23,65.973,75.0,2
+19,2579,South Carolina,2010,AP Top 25,SEC,19,15,5,78.352,69.23,3
+20,254,Utah,2010,AP Top 25,Mountain West,20,33,65,68.245,83.33,1
+21,344,Mississippi State,2010,AP Top 25,SEC,17,23,25,69.059,66.67,2
+22,277,West Virginia,2010,AP Top 25,Big East,31,22,63,69.096,75.0,1
+23,52,Florida State,2010,AP Top 25,ACC,16,13,9,75.517,69.23,2
+24,62,Hawai'i,2010,AP Top 25,Western Athletic,43,46,88,65.26,76.92,1
+25,41,UConn,2010,AP Top 25,Big East,47,47,60,54.904,66.67,2
+1,99,LSU,2011,AP Top 25,SEC,1,2,8,92.068,100.0,7
+2,333,Alabama,2011,AP Top 25,SEC,3,1,24,92.495,91.67,3
+3,197,Oklahoma State,2011,AP Top 25,Big 12,2,3,4,90.251,91.67,5
+4,24,Stanford,2011,AP Top 25,Pac-12,7,5,21,85.91,91.67,2
+5,30,USC,2011,AP Top 25,Pac-12,6,9,17,82.31,83.33,2
+6,2483,Oregon,2011,AP Top 25,Pac-12,4,4,14,87.045,84.61999999999999,3
+7,8,Arkansas,2011,AP Top 25,SEC,5,12,39,75.599,83.33,3
+8,68,Boise State,2011,AP Top 25,Mountain West,9,8,73,88.189,91.67,1
+9,275,Wisconsin,2011,AP Top 25,Big Ten,16,7,50,86.155,84.61999999999999,2
+10,2579,South Carolina,2011,AP Top 25,SEC,11,18,32,70.438,83.33,3
+11,2306,Kansas State,2011,AP Top 25,Big 12,8,35,12,66.246,83.33,4
+12,127,Michigan State,2011,AP Top 25,Big Ten,10,20,34,76.057,76.92,3
+13,130,Michigan,2011,AP Top 25,Big Ten,14,10,41,77.552,83.33,2
+14,228,Clemson,2011,AP Top 25,ACC,27,34,43,58.583,76.92,3
+15,239,Baylor,2011,AP Top 25,Big 12,12,22,19,70.115,75.0,4
+16,2628,TCU,2011,AP Top 25,Mountain West,17,19,84,74.799,83.33,1
+17,259,Virginia Tech,2011,AP Top 25,ACC,25,23,58,70.4,84.61999999999999,0
+18,61,Georgia,2011,AP Top 25,SEC,18,14,28,73.379,76.92,2
+19,201,Oklahoma,2011,AP Top 25,Big 12,13,6,9,80.935,75.0,4
+20,248,Houston,2011,AP Top 25,Conference USA,15,17,109,72.825,92.31,0
+21,158,Nebraska,2011,AP Top 25,Big Ten,24,25,35,66.871,75.0,2
+22,2572,Southern Miss,2011,AP Top 25,Conference USA,20,33,95,67.826,84.61999999999999,1
+23,277,West Virginia,2011,AP Top 25,Big East,22,27,63,61.693,75.0,0
+24,213,Penn State,2011,AP Top 25,Big Ten,19,36,38,60.682,75.0,1
+25,52,Florida State,2011,AP Top 25,ACC,31,15,52,74.029,66.67,1
+1,87,Notre Dame,2012,AP Top 25,FBS Independents,2,50,15,77.75,100.0,5
+2,333,Alabama,2012,AP Top 25,SEC,1,1,19,95.398,92.31,4
+3,194,Ohio State,2012,AP Top 25,Big Ten,3,17,58,73.235,100.0,3
+4,57,Florida,2012,AP Top 25,SEC,4,12,12,77.978,91.67,5
+5,2483,Oregon,2012,AP Top 25,Pac-12,5,2,42,91.031,91.67,3
+6,61,Georgia,2012,AP Top 25,SEC,10,4,33,82.445,84.61999999999999,3
+7,2306,Kansas State,2012,AP Top 25,Big 12,6,9,16,83.399,91.67,5
+8,24,Stanford,2012,AP Top 25,Pac-12,7,13,18,76.83,84.61999999999999,5
+9,99,LSU,2012,AP Top 25,SEC,12,10,29,76.607,83.33,3
+10,245,Texas A&M,2012,AP Top 25,SEC,8,3,11,88.812,83.33,2
+11,2579,South Carolina,2012,AP Top 25,SEC,9,11,25,80.004,83.33,3
+12,201,Oklahoma,2012,AP Top 25,Big 12,11,6,3,78.436,83.33,5
+13,52,Florida State,2012,AP Top 25,ACC,14,5,63,84.804,84.61999999999999,1
+14,228,Clemson,2012,AP Top 25,ACC,13,14,57,75.648,83.33,0
+15,204,Oregon State,2012,AP Top 25,Pac-12,17,20,7,75.285,75.0,4
+16,2459,Northern Illinois,2012,AP Top 25,Mid-American,27,38,122,63.759,92.31,0
+17,26,UCLA,2012,AP Top 25,Pac-12,29,23,23,67.113,69.23,3
+18,328,Utah State,2012,AP Top 25,Western Athletic,20,32,92,75.904,83.33,0
+19,130,Michigan,2012,AP Top 25,Big Ten,26,16,35,69.431,66.67,0
+20,68,Boise State,2012,AP Top 25,Mountain West,24,37,104,72.63,83.33,1
+21,77,Northwestern,2012,AP Top 25,Big Ten,19,41,48,68.992,75.0,1
+22,97,Louisville,2012,AP Top 25,Big East,16,50,69,62.045,83.33,1
+23,158,Nebraska,2012,AP Top 25,Big Ten,18,24,21,68.237,76.92,2
+24,23,San José State,2012,AP Top 25,Western Athletic,21,56,89,66.003,83.33,1
+25,2309,Kent State,2012,AP Top 25,Mid-American,45,63,112,60.425,84.61999999999999,0
+1,52,Florida State,2013,AP Top 25,ACC,1,1,63,96.065,100.0,1
+2,2,Auburn,2013,AP Top 25,SEC,2,12,9,82.316,92.31,5
+3,333,Alabama,2013,AP Top 25,SEC,10,2,38,91.98,91.67,3
+4,127,Michigan State,2013,AP Top 25,Big Ten,3,20,55,75.67,92.31,1
+5,24,Stanford,2013,AP Top 25,Pac-12,6,5,3,85.44,84.61999999999999,6
+6,239,Baylor,2013,AP Top 25,Big 12,13,4,52,86.991,91.67,3
+7,194,Ohio State,2013,AP Top 25,Big Ten,16,7,57,84.286,92.31,1
+8,2579,South Carolina,2013,AP Top 25,SEC,7,10,8,82.367,83.33,2
+9,142,Missouri,2013,AP Top 25,SEC,5,9,19,82.504,84.61999999999999,3
+10,2483,Oregon,2013,AP Top 25,Pac-12,9,3,34,85.847,83.33,3
+11,201,Oklahoma,2013,AP Top 25,Big 12,4,19,33,76.431,83.33,2
+12,228,Clemson,2013,AP Top 25,ACC,11,11,51,80.929,83.33,2
+13,197,Oklahoma State,2013,AP Top 25,Big 12,17,6,25,82.339,83.33,3
+14,99,LSU,2013,AP Top 25,SEC,14,15,26,80.274,75.0,2
+15,2116,UCF,2013,AP Top 25,American Athletic,8,34,73,71.007,91.67,1
+16,9,Arizona State,2013,AP Top 25,Pac-12,15,8,1,79.699,76.92,6
+17,26,UCLA,2013,AP Top 25,Pac-12,12,14,18,79.612,75.0,3
+18,97,Louisville,2013,AP Top 25,American Athletic,19,21,103,81.426,91.67,0
+19,275,Wisconsin,2013,AP Top 25,Big Ten,27,17,50,79.395,75.0,1
+20,245,Texas A&M,2013,AP Top 25,SEC,21,16,32,72.095,66.67,1
+21,278,Fresno State,2013,AP Top 25,Mountain West,31,46,107,61.78,91.67,0
+22,150,Duke,2013,AP Top 25,ACC,29,48,56,61.659,76.92,0
+23,61,Georgia,2013,AP Top 25,SEC,24,18,5,71.242,66.67,3
+24,2459,Northern Illinois,2013,AP Top 25,Mid-American,28,53,113,57.9,92.31,0
+25,87,Notre Dame,2013,AP Top 25,FBS Independents,22,50,31,64.706,66.67,4
+1,333,Alabama,2014,AP Top 25,SEC,2,2,4,87.324,92.31,7
+2,52,Florida State,2014,AP Top 25,ACC,3,14,24,74.8,100.0,3
+3,2483,Oregon,2014,AP Top 25,Pac-12,5,1,13,88.741,92.31,5
+4,239,Baylor,2014,AP Top 25,Big 12,7,6,54,86.246,91.67,3
+5,194,Ohio State,2014,AP Top 25,Big Ten,1,4,35,87.474,92.31,2
+6,2628,TCU,2014,AP Top 25,Big 12,4,3,45,88.026,91.67,2
+7,127,Michigan State,2014,AP Top 25,Big Ten,6,7,53,85.682,83.33,1
+8,344,Mississippi State,2014,AP Top 25,SEC,10,10,44,80.442,83.33,4
+9,145,Ole Miss,2014,AP Top 25,SEC,12,9,5,81.699,75.0,3
+10,59,Georgia Tech,2014,AP Top 25,ACC,13,21,25,78.496,76.92,2
+11,2306,Kansas State,2014,AP Top 25,Big 12,19,18,39,77.252,75.0,1
+12,12,Arizona,2014,AP Top 25,Pac-12,15,25,22,66.915,76.92,3
+13,61,Georgia,2014,AP Top 25,SEC,11,5,20,86.277,75.0,4
+14,26,UCLA,2014,AP Top 25,Pac-12,8,11,1,73.756,75.0,3
+15,9,Arizona State,2014,AP Top 25,Pac-12,14,24,26,73.829,75.0,3
+16,142,Missouri,2014,AP Top 25,SEC,9,26,16,71.744,76.92,3
+17,275,Wisconsin,2014,AP Top 25,Big Ten,18,19,57,74.792,76.92,1
+18,228,Clemson,2014,AP Top 25,ACC,16,20,50,75.832,75.0,0
+19,2,Auburn,2014,AP Top 25,SEC,17,8,2,77.734,66.67,4
+20,97,Louisville,2014,AP Top 25,ACC,27,35,47,68.862,75.0,0
+21,68,Boise State,2014,AP Top 25,Mountain West,24,37,77,68.41,84.61999999999999,0
+22,99,LSU,2014,AP Top 25,SEC,21,15,7,72.909,66.67,4
+23,254,Utah,2014,AP Top 25,Pac-12,20,27,17,73.565,66.67,3
+24,30,USC,2014,AP Top 25,Pac-12,22,13,8,78.729,66.67,2
+25,158,Nebraska,2014,AP Top 25,Big Ten,32,28,63,68.053,75.0,0
+1,333,Alabama,2014,Playoff Committee Rankings,SEC,2,2,4,87.324,92.31,7
+2,2483,Oregon,2014,Playoff Committee Rankings,Pac-12,5,1,13,88.741,92.31,5
+3,52,Florida State,2014,Playoff Committee Rankings,ACC,3,14,24,74.8,100.0,3
+4,194,Ohio State,2014,Playoff Committee Rankings,Big Ten,1,4,35,87.474,92.31,2
+5,239,Baylor,2014,Playoff Committee Rankings,Big 12,7,6,54,86.246,91.67,3
+6,2628,TCU,2014,Playoff Committee Rankings,Big 12,4,3,45,88.026,91.67,2
+7,344,Mississippi State,2014,Playoff Committee Rankings,SEC,10,10,44,80.442,83.33,4
+8,127,Michigan State,2014,Playoff Committee Rankings,Big Ten,6,7,53,85.682,83.33,1
+9,145,Ole Miss,2014,Playoff Committee Rankings,SEC,12,9,5,81.699,75.0,3
+10,12,Arizona,2014,Playoff Committee Rankings,Pac-12,15,25,22,66.915,76.92,3
+11,2306,Kansas State,2014,Playoff Committee Rankings,Big 12,19,18,39,77.252,75.0,1
+12,59,Georgia Tech,2014,Playoff Committee Rankings,ACC,13,21,25,78.496,76.92,2
+13,61,Georgia,2014,Playoff Committee Rankings,SEC,11,5,20,86.277,75.0,4
+14,26,UCLA,2014,Playoff Committee Rankings,Pac-12,8,11,1,73.756,75.0,3
+15,9,Arizona State,2014,Playoff Committee Rankings,Pac-12,14,24,26,73.829,75.0,3
+16,142,Missouri,2014,Playoff Committee Rankings,SEC,9,26,16,71.744,76.92,3
+17,228,Clemson,2014,Playoff Committee Rankings,ACC,16,20,50,75.832,75.0,0
+18,275,Wisconsin,2014,Playoff Committee Rankings,Big Ten,18,19,57,74.792,76.92,1
+19,2,Auburn,2014,Playoff Committee Rankings,SEC,17,8,2,77.734,66.67,4
+20,68,Boise State,2014,Playoff Committee Rankings,Mountain West,24,37,77,68.41,84.61999999999999,0
+21,97,Louisville,2014,Playoff Committee Rankings,ACC,27,35,47,68.862,75.0,0
+22,254,Utah,2014,Playoff Committee Rankings,Pac-12,20,27,17,73.565,66.67,3
+23,99,LSU,2014,Playoff Committee Rankings,SEC,21,15,7,72.909,66.67,4
+24,30,USC,2014,Playoff Committee Rankings,Pac-12,22,13,8,78.729,66.67,2
+25,135,Minnesota,2014,Playoff Committee Rankings,Big Ten,34,39,51,62.265,66.67,1
+1,228,Clemson,2015,AP Top 25,ACC,2,5,17,86.336,100.0,2
+2,333,Alabama,2015,AP Top 25,SEC,1,1,1,89.982,92.31,9
+3,127,Michigan State,2015,AP Top 25,Big Ten,6,18,36,72.6,92.31,3
+4,201,Oklahoma,2015,AP Top 25,Big 12,3,2,26,84.773,91.67,5
+5,24,Stanford,2015,AP Top 25,Pac-12,5,7,13,80.723,84.61999999999999,5
+6,2294,Iowa,2015,AP Top 25,Big Ten,11,33,59,71.319,92.31,1
+7,194,Ohio State,2015,AP Top 25,Big Ten,4,3,57,82.84,91.67,1
+8,87,Notre Dame,2015,AP Top 25,FBS Independents,10,50,16,79.028,83.33,1
+9,52,Florida State,2015,AP Top 25,ACC,24,13,52,73.78,83.33,1
+10,153,North Carolina,2015,AP Top 25,ACC,20,16,53,78.693,84.61999999999999,0
+11,2628,TCU,2015,AP Top 25,Big 12,7,10,42,73.121,83.33,2
+12,77,Northwestern,2015,AP Top 25,Big Ten,17,62,41,60.121,83.33,2
+13,197,Oklahoma State,2015,AP Top 25,Big 12,12,24,38,69.672,83.33,2
+14,248,Houston,2015,AP Top 25,American Athletic,13,34,94,69.598,92.31,0
+15,2483,Oregon,2015,AP Top 25,Pac-12,21,23,22,72.944,75.0,4
+16,145,Ole Miss,2015,AP Top 25,SEC,8,4,23,84.02,75.0,5
+17,130,Michigan,2015,AP Top 25,Big Ten,22,15,49,77.514,75.0,0
+18,239,Baylor,2015,AP Top 25,Big 12,19,6,60,79.177,75.0,2
+19,57,Florida,2015,AP Top 25,SEC,14,29,18,66.568,76.92,3
+20,254,Utah,2015,AP Top 25,Pac-12,15,27,29,70.843,75.0,4
+21,2426,Navy,2015,AP Top 25,American Athletic,23,44,81,73.054,83.33,0
+22,99,LSU,2015,AP Top 25,SEC,9,8,3,75.302,72.72999999999999,4
+23,275,Wisconsin,2015,AP Top 25,Big Ten,27,26,66,68.446,75.0,0
+24,218,Temple,2015,AP Top 25,American Athletic,44,51,78,58.021,76.92,0
+25,98,Western Kentucky,2015,AP Top 25,Conference USA,28,31,95,74.224,84.61999999999999,0
+1,228,Clemson,2015,Playoff Committee Rankings,ACC,2,5,17,86.336,100.0,2
+2,333,Alabama,2015,Playoff Committee Rankings,SEC,1,1,1,89.982,92.31,9
+3,127,Michigan State,2015,Playoff Committee Rankings,Big Ten,6,18,36,72.6,92.31,3
+4,201,Oklahoma,2015,Playoff Committee Rankings,Big 12,3,2,26,84.773,91.67,5
+5,2294,Iowa,2015,Playoff Committee Rankings,Big Ten,11,33,59,71.319,92.31,1
+6,24,Stanford,2015,Playoff Committee Rankings,Pac-12,5,7,13,80.723,84.61999999999999,5
+7,194,Ohio State,2015,Playoff Committee Rankings,Big Ten,4,3,57,82.84,91.67,1
+8,87,Notre Dame,2015,Playoff Committee Rankings,FBS Independents,10,50,16,79.028,83.33,1
+9,52,Florida State,2015,Playoff Committee Rankings,ACC,24,13,52,73.78,83.33,1
+10,153,North Carolina,2015,Playoff Committee Rankings,ACC,20,16,53,78.693,84.61999999999999,0
+11,2628,TCU,2015,Playoff Committee Rankings,Big 12,7,10,42,73.121,83.33,2
+12,145,Ole Miss,2015,Playoff Committee Rankings,SEC,8,4,23,84.02,75.0,5
+13,77,Northwestern,2015,Playoff Committee Rankings,Big Ten,17,62,41,60.121,83.33,2
+14,130,Michigan,2015,Playoff Committee Rankings,Big Ten,22,15,49,77.514,75.0,0
+15,2483,Oregon,2015,Playoff Committee Rankings,Pac-12,21,23,22,72.944,75.0,4
+16,197,Oklahoma State,2015,Playoff Committee Rankings,Big 12,12,24,38,69.672,83.33,2
+17,239,Baylor,2015,Playoff Committee Rankings,Big 12,19,6,60,79.177,75.0,2
+18,248,Houston,2015,Playoff Committee Rankings,American Athletic,13,34,94,69.598,92.31,0
+19,57,Florida,2015,Playoff Committee Rankings,SEC,14,29,18,66.568,76.92,3
+20,99,LSU,2015,Playoff Committee Rankings,SEC,9,8,3,75.302,72.72999999999999,4
+21,2426,Navy,2015,Playoff Committee Rankings,American Athletic,23,44,81,73.054,83.33,0
+22,254,Utah,2015,Playoff Committee Rankings,Pac-12,15,27,29,70.843,75.0,4
+23,2633,Tennessee,2015,Playoff Committee Rankings,SEC,26,9,32,77.852,66.67,1
+24,218,Temple,2015,Playoff Committee Rankings,American Athletic,44,51,78,58.021,76.92,0
+25,30,USC,2015,Playoff Committee Rankings,Pac-12,33,12,2,71.776,61.53999999999999,3
+1,333,Alabama,2016,AP Top 25,SEC,1,1,1,93.495,100.0,8
+2,194,Ohio State,2016,AP Top 25,Big Ten,3,4,20,85.216,91.67,3
+3,228,Clemson,2016,AP Top 25,ACC,2,2,9,87.077,92.31,4
+4,264,Washington,2016,AP Top 25,Pac-12,5,5,52,89.335,92.31,3
+5,213,Penn State,2016,AP Top 25,Big Ten,9,13,37,72.595,84.61999999999999,3
+6,130,Michigan,2016,AP Top 25,Big Ten,12,3,53,88.86,83.33,3
+7,201,Oklahoma,2016,AP Top 25,Big 12,4,7,10,82.757,83.33,3
+8,275,Wisconsin,2016,AP Top 25,Big Ten,7,12,25,79.326,76.92,2
+9,30,USC,2016,AP Top 25,Pac-12,8,10,7,80.594,75.0,2
+10,52,Florida State,2016,AP Top 25,ACC,6,8,2,80.595,75.0,3
+11,38,Colorado,2016,AP Top 25,Pac-12,11,19,18,73.647,76.92,2
+12,2711,Western Michigan,2016,AP Top 25,Mid-American,15,26,108,74.204,100.0,0
+13,197,Oklahoma State,2016,AP Top 25,Big 12,14,15,41,71.435,75.0,3
+14,277,West Virginia,2016,AP Top 25,Big 12,13,24,22,66.812,83.33,1
+15,97,Louisville,2016,AP Top 25,ACC,25,9,58,80.105,75.0,1
+16,24,Stanford,2016,AP Top 25,Pac-12,10,18,5,76.127,75.0,2
+17,2,Auburn,2016,AP Top 25,SEC,23,11,16,74.622,66.67,2
+18,259,Virginia Tech,2016,AP Top 25,ACC,19,23,44,71.105,69.23,3
+19,99,LSU,2016,AP Top 25,SEC,16,6,3,82.902,63.63999999999999,2
+20,57,Florida,2016,AP Top 25,SEC,17,22,27,72.395,66.67,1
+21,2294,Iowa,2016,AP Top 25,Big Ten,39,30,55,65.452,66.67,1
+22,221,Pittsburgh,2016,AP Top 25,ACC,28,25,30,69.674,66.67,2
+23,218,Temple,2016,AP Top 25,American Athletic,43,40,84,65.361,76.92,0
+24,158,Nebraska,2016,AP Top 25,Big Ten,26,48,59,56.067,75.0,0
+25,58,South Florida,2016,AP Top 25,American Athletic,20,36,76,64.88,83.33,0
+1,333,Alabama,2016,Playoff Committee Rankings,SEC,1,1,1,93.495,100.0,8
+2,228,Clemson,2016,Playoff Committee Rankings,ACC,2,2,9,87.077,92.31,4
+3,194,Ohio State,2016,Playoff Committee Rankings,Big Ten,3,4,20,85.216,91.67,3
+4,264,Washington,2016,Playoff Committee Rankings,Pac-12,5,5,52,89.335,92.31,3
+5,213,Penn State,2016,Playoff Committee Rankings,Big Ten,9,13,37,72.595,84.61999999999999,3
+6,130,Michigan,2016,Playoff Committee Rankings,Big Ten,12,3,53,88.86,83.33,3
+7,201,Oklahoma,2016,Playoff Committee Rankings,Big 12,4,7,10,82.757,83.33,3
+8,275,Wisconsin,2016,Playoff Committee Rankings,Big Ten,7,12,25,79.326,76.92,2
+9,30,USC,2016,Playoff Committee Rankings,Pac-12,8,10,7,80.594,75.0,2
+10,38,Colorado,2016,Playoff Committee Rankings,Pac-12,11,19,18,73.647,76.92,2
+11,52,Florida State,2016,Playoff Committee Rankings,ACC,6,8,2,80.595,75.0,3
+12,197,Oklahoma State,2016,Playoff Committee Rankings,Big 12,14,15,41,71.435,75.0,3
+13,97,Louisville,2016,Playoff Committee Rankings,ACC,25,9,58,80.105,75.0,1
+14,2,Auburn,2016,Playoff Committee Rankings,SEC,23,11,16,74.622,66.67,2
+15,2711,Western Michigan,2016,Playoff Committee Rankings,Mid-American,15,26,108,74.204,100.0,0
+16,277,West Virginia,2016,Playoff Committee Rankings,Big 12,13,24,22,66.812,83.33,1
+17,57,Florida,2016,Playoff Committee Rankings,SEC,17,22,27,72.395,66.67,1
+18,24,Stanford,2016,Playoff Committee Rankings,Pac-12,10,18,5,76.127,75.0,2
+19,254,Utah,2016,Playoff Committee Rankings,Pac-12,27,33,51,64.092,66.67,1
+20,99,LSU,2016,Playoff Committee Rankings,SEC,16,6,3,82.902,63.63999999999999,2
+21,2633,Tennessee,2016,Playoff Committee Rankings,SEC,24,17,43,65.249,66.67,2
+22,259,Virginia Tech,2016,Playoff Committee Rankings,ACC,19,23,44,71.105,69.23,3
+23,221,Pittsburgh,2016,Playoff Committee Rankings,ACC,28,25,30,69.674,66.67,2
+24,218,Temple,2016,Playoff Committee Rankings,American Athletic,43,40,84,65.361,76.92,0
+25,2426,Navy,2016,Playoff Committee Rankings,American Athletic,54,57,69,57.192,69.23,0
+1,228,Clemson,2017,AP Top 25,ACC,3,5,3,89.013,92.31,6
+2,201,Oklahoma,2017,AP Top 25,Big 12,4,6,13,85.889,92.31,6
+3,61,Georgia,2017,AP Top 25,SEC,2,3,4,91.567,92.31,2
+4,333,Alabama,2017,AP Top 25,SEC,1,1,29,92.784,91.67,3
+5,194,Ohio State,2017,AP Top 25,Big Ten,7,2,32,89.505,84.61999999999999,3
+6,275,Wisconsin,2017,AP Top 25,Big Ten,5,7,48,84.735,92.31,3
+7,2,Auburn,2017,AP Top 25,SEC,11,9,9,82.35,76.92,3
+8,30,USC,2017,AP Top 25,Pac-12,12,16,5,71.709,84.61999999999999,3
+9,213,Penn State,2017,AP Top 25,Big Ten,8,4,51,89.839,83.33,3
+10,2116,UCF,2017,AP Top 25,American Athletic,6,15,77,80.563,100.0,2
+11,2390,Miami,2017,AP Top 25,ACC,14,17,17,71.574,83.33,2
+12,264,Washington,2017,AP Top 25,Pac-12,19,8,52,82.38,83.33,1
+13,2628,TCU,2017,AP Top 25,Big 12,9,12,30,80.015,76.92,3
+14,87,Notre Dame,2017,AP Top 25,FBS Independents,10,50,2,82.743,75.0,2
+15,24,Stanford,2017,AP Top 25,Pac-12,22,13,6,72.865,69.23,2
+16,99,LSU,2017,AP Top 25,SEC,20,14,44,74.853,75.0,1
+17,197,Oklahoma State,2017,AP Top 25,Big 12,15,11,35,80.184,75.0,2
+18,127,Michigan State,2017,AP Top 25,Big Ten,13,32,26,69.028,75.0,3
+19,235,Memphis,2017,AP Top 25,American Athletic,28,30,78,65.882,83.33,0
+20,77,Northwestern,2017,AP Top 25,Big Ten,17,27,60,62.089,75.0,1
+21,265,Washington State,2017,AP Top 25,Pac-12,23,36,45,62.213,75.0,3
+22,259,Virginia Tech,2017,AP Top 25,ACC,24,18,58,71.726,75.0,0
+23,58,South Florida,2017,AP Top 25,American Athletic,31,44,108,62.151,81.82000000000001,0
+24,344,Mississippi State,2017,AP Top 25,SEC,18,19,41,73.581,66.67,1
+25,68,Boise State,2017,AP Top 25,Mountain West,30,41,76,67.782,76.92,0
+1,228,Clemson,2017,Playoff Committee Rankings,ACC,3,5,3,89.013,92.31,6
+2,201,Oklahoma,2017,Playoff Committee Rankings,Big 12,4,6,13,85.889,92.31,6
+3,61,Georgia,2017,Playoff Committee Rankings,SEC,2,3,4,91.567,92.31,2
+4,333,Alabama,2017,Playoff Committee Rankings,SEC,1,1,29,92.784,91.67,3
+5,194,Ohio State,2017,Playoff Committee Rankings,Big Ten,7,2,32,89.505,84.61999999999999,3
+6,275,Wisconsin,2017,Playoff Committee Rankings,Big Ten,5,7,48,84.735,92.31,3
+7,2,Auburn,2017,Playoff Committee Rankings,SEC,11,9,9,82.35,76.92,3
+8,30,USC,2017,Playoff Committee Rankings,Pac-12,12,16,5,71.709,84.61999999999999,3
+9,213,Penn State,2017,Playoff Committee Rankings,Big Ten,8,4,51,89.839,83.33,3
+10,2390,Miami,2017,Playoff Committee Rankings,ACC,14,17,17,71.574,83.33,2
+11,264,Washington,2017,Playoff Committee Rankings,Pac-12,19,8,52,82.38,83.33,1
+12,2116,UCF,2017,Playoff Committee Rankings,American Athletic,6,15,77,80.563,100.0,2
+13,24,Stanford,2017,Playoff Committee Rankings,Pac-12,22,13,6,72.865,69.23,2
+14,87,Notre Dame,2017,Playoff Committee Rankings,FBS Independents,10,50,2,82.743,75.0,2
+15,2628,TCU,2017,Playoff Committee Rankings,Big 12,9,12,30,80.015,76.92,3
+16,127,Michigan State,2017,Playoff Committee Rankings,Big Ten,13,32,26,69.028,75.0,3
+17,99,LSU,2017,Playoff Committee Rankings,SEC,20,14,44,74.853,75.0,1
+18,265,Washington State,2017,Playoff Committee Rankings,Pac-12,23,36,45,62.213,75.0,3
+19,197,Oklahoma State,2017,Playoff Committee Rankings,Big 12,15,11,35,80.184,75.0,2
+20,235,Memphis,2017,Playoff Committee Rankings,American Athletic,28,30,78,65.882,83.33,0
+21,77,Northwestern,2017,Playoff Committee Rankings,Big Ten,17,27,60,62.089,75.0,1
+22,259,Virginia Tech,2017,Playoff Committee Rankings,ACC,24,18,58,71.726,75.0,0
+23,344,Mississippi State,2017,Playoff Committee Rankings,SEC,18,19,41,73.581,66.67,1
+24,152,NC State,2017,Playoff Committee Rankings,ACC,16,21,10,72.232,66.67,2
+25,68,Boise State,2017,Playoff Committee Rankings,Mountain West,30,41,76,67.782,76.92,0
+1,333,Alabama,2018,AP Top 25,SEC,2,2,21,96.864,100.0,6
+2,228,Clemson,2018,AP Top 25,ACC,1,1,22,90.839,100.0,2
+3,87,Notre Dame,2018,AP Top 25,FBS Independents,4,50,23,81.858,100.0,3
+4,201,Oklahoma,2018,AP Top 25,Big 12,5,5,9,83.298,92.31,3
+5,194,Ohio State,2018,AP Top 25,Big Ten,3,4,40,79.51,92.31,2
+6,61,Georgia,2018,AP Top 25,SEC,7,3,8,93.166,84.61999999999999,4
+7,2116,UCF,2018,AP Top 25,American Athletic,14,25,97,72.771,100.0,0
+8,130,Michigan,2018,AP Top 25,Big Ten,9,6,18,83.635,83.33,2
+9,264,Washington,2018,AP Top 25,Pac-12,15,10,11,78.683,76.92,4
+10,57,Florida,2018,AP Top 25,SEC,10,11,37,76.269,75.0,2
+11,99,LSU,2018,AP Top 25,SEC,6,17,10,79.748,75.0,4
+12,265,Washington State,2018,AP Top 25,Pac-12,11,18,53,73.587,83.33,2
+13,213,Penn State,2018,AP Top 25,Big Ten,20,8,31,74.012,75.0,2
+14,251,Texas,2018,AP Top 25,Big 12,13,19,4,70.833,69.23,1
+15,277,West Virginia,2018,AP Top 25,Big 12,24,15,33,78.616,72.72999999999999,1
+16,96,Kentucky,2018,AP Top 25,SEC,8,26,38,70.707,75.0,3
+17,183,Syracuse,2018,AP Top 25,ACC,16,28,63,72.679,75.0,0
+18,344,Mississippi State,2018,AP Top 25,SEC,26,9,27,78.503,66.67,2
+19,278,Fresno State,2018,AP Top 25,Mountain West,17,22,82,77.633,84.61999999999999,1
+20,254,Utah,2018,AP Top 25,Pac-12,30,20,13,75.925,69.23,1
+21,245,Texas A&M,2018,AP Top 25,SEC,12,13,14,70.06,66.67,2
+22,349,Army,2018,AP Top 25,FBS Independents,21,56,106,55.441,83.33,0
+23,68,Boise State,2018,AP Top 25,Mountain West,31,29,69,68.352,76.92,2
+24,142,Missouri,2018,AP Top 25,SEC,28,14,19,78.944,66.67,1
+25,66,Iowa State,2018,AP Top 25,Big 12,32,38,29,62.122,66.67,2
+1,333,Alabama,2018,Playoff Committee Rankings,SEC,2,2,21,96.864,100.0,6
+2,228,Clemson,2018,Playoff Committee Rankings,ACC,1,1,22,90.839,100.0,2
+3,87,Notre Dame,2018,Playoff Committee Rankings,FBS Independents,4,50,23,81.858,100.0,3
+4,201,Oklahoma,2018,Playoff Committee Rankings,Big 12,5,5,9,83.298,92.31,3
+5,61,Georgia,2018,Playoff Committee Rankings,SEC,7,3,8,93.166,84.61999999999999,4
+6,194,Ohio State,2018,Playoff Committee Rankings,Big Ten,3,4,40,79.51,92.31,2
+7,130,Michigan,2018,Playoff Committee Rankings,Big Ten,9,6,18,83.635,83.33,2
+8,2116,UCF,2018,Playoff Committee Rankings,American Athletic,14,25,97,72.771,100.0,0
+9,264,Washington,2018,Playoff Committee Rankings,Pac-12,15,10,11,78.683,76.92,4
+10,57,Florida,2018,Playoff Committee Rankings,SEC,10,11,37,76.269,75.0,2
+11,99,LSU,2018,Playoff Committee Rankings,SEC,6,17,10,79.748,75.0,4
+12,213,Penn State,2018,Playoff Committee Rankings,Big Ten,20,8,31,74.012,75.0,2
+13,265,Washington State,2018,Playoff Committee Rankings,Pac-12,11,18,53,73.587,83.33,2
+14,96,Kentucky,2018,Playoff Committee Rankings,SEC,8,26,38,70.707,75.0,3
+15,251,Texas,2018,Playoff Committee Rankings,Big 12,13,19,4,70.833,69.23,1
+16,277,West Virginia,2018,Playoff Committee Rankings,Big 12,24,15,33,78.616,72.72999999999999,1
+17,254,Utah,2018,Playoff Committee Rankings,Pac-12,30,20,13,75.925,69.23,1
+18,344,Mississippi State,2018,Playoff Committee Rankings,SEC,26,9,27,78.503,66.67,2
+19,245,Texas A&M,2018,Playoff Committee Rankings,SEC,12,13,14,70.06,66.67,2
+20,183,Syracuse,2018,Playoff Committee Rankings,ACC,16,28,63,72.679,75.0,0
+21,278,Fresno State,2018,Playoff Committee Rankings,Mountain West,17,22,82,77.633,84.61999999999999,1
+22,77,Northwestern,2018,Playoff Committee Rankings,Big Ten,19,37,6,60.173,61.53999999999999,2
+23,142,Missouri,2018,Playoff Committee Rankings,SEC,28,14,19,78.944,66.67,1
+24,66,Iowa State,2018,Playoff Committee Rankings,Big 12,32,38,29,62.122,66.67,2
+25,68,Boise State,2018,Playoff Committee Rankings,Mountain West,31,29,69,68.352,76.92,2
+1,99,LSU,2019,AP Top 25,SEC,1,3,3,95.206,100.0,6
+2,194,Ohio State,2019,AP Top 25,Big Ten,2,1,8,96.561,100.0,5
+3,228,Clemson,2019,AP Top 25,ACC,3,2,49,94.51,100.0,2
+4,201,Oklahoma,2019,AP Top 25,Big 12,9,13,21,82.365,92.31,5
+5,61,Georgia,2019,AP Top 25,SEC,4,5,12,85.767,84.61999999999999,4
+6,57,Florida,2019,AP Top 25,SEC,5,9,17,83.091,83.33,2
+7,2483,Oregon,2019,AP Top 25,Pac-12,8,6,28,82.242,84.61999999999999,3
+8,239,Baylor,2019,AP Top 25,Big 12,16,17,46,76.056,84.61999999999999,3
+9,2,Auburn,2019,AP Top 25,SEC,12,10,2,81.938,75.0,3
+9,333,Alabama,2019,AP Top 25,SEC,7,4,40,92.696,83.33,1
+11,275,Wisconsin,2019,AP Top 25,Big Ten,14,8,10,86.153,76.92,3
+12,254,Utah,2019,AP Top 25,Pac-12,18,14,47,82.665,84.61999999999999,1
+13,213,Penn State,2019,AP Top 25,Big Ten,6,7,36,83.086,83.33,2
+14,87,Notre Dame,2019,AP Top 25,FBS Independents,10,50,35,80.759,83.33,1
+15,235,Memphis,2019,AP Top 25,American Athletic,20,24,71,70.959,92.31,2
+16,135,Minnesota,2019,AP Top 25,Big Ten,11,18,50,74.544,83.33,1
+17,130,Michigan,2019,AP Top 25,Big Ten,13,12,6,76.205,75.0,1
+18,68,Boise State,2019,AP Top 25,Mountain West,24,28,89,67.612,92.31,0
+19,2294,Iowa,2019,AP Top 25,Big Ten,15,15,31,75.398,75.0,2
+20,2026,App State,2019,AP Top 25,Sun Belt,17,29,110,69.465,92.31,1
+21,2426,Navy,2019,AP Top 25,American Athletic,19,40,74,70.216,83.33,0
+22,30,USC,2019,AP Top 25,Pac-12,25,23,4,68.148,66.67,1
+23,2132,Cincinnati,2019,AP Top 25,American Athletic,22,30,70,63.86,76.92,1
+24,2005,Air Force,2019,AP Top 25,Mountain West,23,38,80,70.907,83.33,0
+25,197,Oklahoma State,2019,AP Top 25,Big 12,31,26,19,67.394,66.67,1
+1,99,LSU,2019,Playoff Committee Rankings,SEC,1,3,3,95.206,100.0,6
+2,194,Ohio State,2019,Playoff Committee Rankings,Big Ten,2,1,8,96.561,100.0,5
+3,228,Clemson,2019,Playoff Committee Rankings,ACC,3,2,49,94.51,100.0,2
+4,201,Oklahoma,2019,Playoff Committee Rankings,Big 12,9,13,21,82.365,92.31,5
+5,61,Georgia,2019,Playoff Committee Rankings,SEC,4,5,12,85.767,84.61999999999999,4
+6,2483,Oregon,2019,Playoff Committee Rankings,Pac-12,8,6,28,82.242,84.61999999999999,3
+7,239,Baylor,2019,Playoff Committee Rankings,Big 12,16,17,46,76.056,84.61999999999999,3
+8,275,Wisconsin,2019,Playoff Committee Rankings,Big Ten,14,8,10,86.153,76.92,3
+9,57,Florida,2019,Playoff Committee Rankings,SEC,5,9,17,83.091,83.33,2
+10,213,Penn State,2019,Playoff Committee Rankings,Big Ten,6,7,36,83.086,83.33,2
+11,254,Utah,2019,Playoff Committee Rankings,Pac-12,18,14,47,82.665,84.61999999999999,1
+12,2,Auburn,2019,Playoff Committee Rankings,SEC,12,10,2,81.938,75.0,3
+13,333,Alabama,2019,Playoff Committee Rankings,SEC,7,4,40,92.696,83.33,1
+14,130,Michigan,2019,Playoff Committee Rankings,Big Ten,13,12,6,76.205,75.0,1
+15,87,Notre Dame,2019,Playoff Committee Rankings,FBS Independents,10,50,35,80.759,83.33,1
+16,2294,Iowa,2019,Playoff Committee Rankings,Big Ten,15,15,31,75.398,75.0,2
+17,235,Memphis,2019,Playoff Committee Rankings,American Athletic,20,24,71,70.959,92.31,2
+18,135,Minnesota,2019,Playoff Committee Rankings,Big Ten,11,18,50,74.544,83.33,1
+19,68,Boise State,2019,Playoff Committee Rankings,Mountain West,24,28,89,67.612,92.31,0
+20,2026,App State,2019,Playoff Committee Rankings,Sun Belt,17,29,110,69.465,92.31,1
+21,2132,Cincinnati,2019,Playoff Committee Rankings,American Athletic,22,30,70,63.86,76.92,1
+22,30,USC,2019,Playoff Committee Rankings,Pac-12,25,23,4,68.148,66.67,1
+23,2426,Navy,2019,Playoff Committee Rankings,American Athletic,19,40,74,70.216,83.33,0
+24,258,Virginia,2019,Playoff Committee Rankings,ACC,29,42,55,61.82,69.23,1
+25,197,Oklahoma State,2019,Playoff Committee Rankings,Big 12,31,26,19,67.394,66.67,1
+1,333,Alabama,2020,AP Top 25,SEC,1,1,6,96.399,100.0,5
+2,87,Notre Dame,2020,AP Top 25,ACC,4,7,8,77.26,90.91,2
+3,194,Ohio State,2020,AP Top 25,Big Ten,2,2,15,91.066,100.0,3
+4,228,Clemson,2020,AP Top 25,ACC,6,3,20,88.339,90.91,2
+5,245,Texas A&M,2020,AP Top 25,SEC,3,8,12,79.843,88.89,3
+6,2132,Cincinnati,2020,AP Top 25,American Athletic,10,14,54,76.66,100.0,1
+7,84,Indiana,2020,AP Top 25,Big Ten,13,16,25,74.257,85.71,2
+8,66,Iowa State,2020,AP Top 25,Big 12,8,10,7,78.265,72.72999999999999,3
+9,324,Coastal Carolina,2020,AP Top 25,Sun Belt,16,30,78,68.293,100.0,1
+10,61,Georgia,2020,AP Top 25,SEC,7,5,11,81.483,77.78,1
+11,57,Florida,2020,AP Top 25,SEC,17,11,1,78.288,72.72999999999999,1
+12,201,Oklahoma,2020,AP Top 25,Big 12,5,4,19,88.069,80.0,4
+13,30,USC,2020,AP Top 25,Pac-12,11,18,63,66.832,83.33,3
+14,252,BYU,2020,AP Top 25,FBS Independents,14,13,69,83.801,90.91,0
+15,77,Northwestern,2020,AP Top 25,Big Ten,9,20,22,73.362,75.0,2
+16,153,North Carolina,2020,AP Top 25,ACC,34,26,42,67.446,72.72999999999999,1
+17,309,Louisiana,2020,AP Top 25,Sun Belt,12,36,58,64.405,90.0,1
+18,2294,Iowa,2020,AP Top 25,Big Ten,18,12,50,81.974,75.0,2
+19,2390,Miami,2020,AP Top 25,ACC,20,25,32,67.723,80.0,0
+20,202,Tulsa,2020,AP Top 25,American Athletic,28,37,49,60.192,75.0,1
+21,251,Texas,2020,AP Top 25,Big 12,19,6,34,73.424,66.67,1
+22,2335,Liberty,2020,AP Top 25,FBS Independents,21,76,95,57.359,90.0,0
+23,2084,Buffalo,2020,AP Top 25,Mid-American,31,40,112,64.015,83.33,0
+24,152,NC State,2020,AP Top 25,ACC,40,62,53,52.16,72.72999999999999,0
+25,23,San José State,2020,AP Top 25,Mountain West,23,71,97,56.836,100.0,0
+1,333,Alabama,2020,Playoff Committee Rankings,SEC,1,1,6,96.399,100.0,5
+2,87,Notre Dame,2020,Playoff Committee Rankings,ACC,4,7,8,77.26,90.91,2
+3,228,Clemson,2020,Playoff Committee Rankings,ACC,6,3,20,88.339,90.91,2
+4,194,Ohio State,2020,Playoff Committee Rankings,Big Ten,2,2,15,91.066,100.0,3
+5,245,Texas A&M,2020,Playoff Committee Rankings,SEC,3,8,12,79.843,88.89,3
+6,66,Iowa State,2020,Playoff Committee Rankings,Big 12,8,10,7,78.265,72.72999999999999,3
+7,57,Florida,2020,Playoff Committee Rankings,SEC,17,11,1,78.288,72.72999999999999,1
+8,61,Georgia,2020,Playoff Committee Rankings,SEC,7,5,11,81.483,77.78,1
+9,2132,Cincinnati,2020,Playoff Committee Rankings,American Athletic,10,14,54,76.66,100.0,1
+10,201,Oklahoma,2020,Playoff Committee Rankings,Big 12,5,4,19,88.069,80.0,4
+11,84,Indiana,2020,Playoff Committee Rankings,Big Ten,13,16,25,74.257,85.71,2
+12,324,Coastal Carolina,2020,Playoff Committee Rankings,Sun Belt,16,30,78,68.293,100.0,1
+13,30,USC,2020,Playoff Committee Rankings,Pac-12,11,18,63,66.832,83.33,3
+14,77,Northwestern,2020,Playoff Committee Rankings,Big Ten,9,20,22,73.362,75.0,2
+15,153,North Carolina,2020,Playoff Committee Rankings,ACC,34,26,42,67.446,72.72999999999999,1
+16,2294,Iowa,2020,Playoff Committee Rankings,Big Ten,18,12,50,81.974,75.0,2
+17,252,BYU,2020,Playoff Committee Rankings,FBS Independents,14,13,69,83.801,90.91,0
+18,2390,Miami,2020,Playoff Committee Rankings,ACC,20,25,32,67.723,80.0,0
+19,309,Louisiana,2020,Playoff Committee Rankings,Sun Belt,12,36,58,64.405,90.0,1
+20,251,Texas,2020,Playoff Committee Rankings,Big 12,19,6,34,73.424,66.67,1
+21,197,Oklahoma State,2020,Playoff Committee Rankings,Big 12,15,15,18,72.496,70.0,1
+22,152,NC State,2020,Playoff Committee Rankings,ACC,40,62,53,52.16,72.72999999999999,0
+23,202,Tulsa,2020,Playoff Committee Rankings,American Athletic,28,37,49,60.192,75.0,1
+24,23,San José State,2020,Playoff Committee Rankings,Mountain West,23,71,97,56.836,100.0,0
+25,38,Colorado,2020,Playoff Committee Rankings,Pac-12,25,59,66,60.133,80.0,1
+1,333,Alabama,2021,AP Top 25,SEC,2,2,1,88.111,92.31,6
+2,130,Michigan,2021,AP Top 25,Big Ten,3,4,5,84.344,92.31,4
+3,61,Georgia,2021,AP Top 25,SEC,1,1,3,95.683,92.31,5
+4,2132,Cincinnati,2021,AP Top 25,American Athletic,6,10,54,82.123,100.0,1
+5,87,Notre Dame,2021,AP Top 25,FBS Independents,10,6,43,75.258,91.67,2
+6,239,Baylor,2021,AP Top 25,Big 12,7,15,25,75.994,84.61999999999999,4
+7,194,Ohio State,2021,AP Top 25,Big Ten,8,3,27,86.705,83.33,5
+8,145,Ole Miss,2021,AP Top 25,SEC,12,18,19,72.083,83.33,3
+9,197,Oklahoma State,2021,AP Top 25,Big 12,4,7,18,79.45,84.61999999999999,3
+10,254,Utah,2021,AP Top 25,Pac-12,27,11,47,76.747,76.92,2
+11,127,Michigan State,2021,AP Top 25,Big Ten,5,19,13,74.12,83.33,4
+12,252,BYU,2021,AP Top 25,FBS Independents,25,40,70,65.61,83.33,1
+13,221,Pittsburgh,2021,AP Top 25,ACC,21,12,57,75.237,84.61999999999999,3
+14,201,Oklahoma,2021,AP Top 25,Big 12,9,5,40,76.795,83.33,3
+15,2483,Oregon,2021,AP Top 25,Pac-12,20,30,8,66.258,76.92,1
+16,309,Louisiana,2021,AP Top 25,Sun Belt,11,48,101,60.444,92.31,0
+17,2294,Iowa,2021,AP Top 25,Big Ten,16,32,23,65.621,76.92,4
+18,152,NC State,2021,AP Top 25,ACC,23,16,63,73.063,75.0,1
+19,228,Clemson,2021,AP Top 25,ACC,13,8,16,71.489,75.0,1
+20,154,Wake Forest,2021,AP Top 25,ACC,15,22,45,72.281,76.92,1
+21,248,Houston,2021,AP Top 25,American Athletic,17,37,78,65.858,84.61999999999999,0
+22,8,Arkansas,2021,AP Top 25,SEC,14,21,2,70.233,66.67,2
+23,245,Texas A&M,2021,AP Top 25,SEC,29,14,52,72.065,66.67,2
+24,2636,UTSA,2021,AP Top 25,Conference USA,26,57,118,60.42,92.31,0
+25,96,Kentucky,2021,AP Top 25,SEC,19,28,32,67.703,75.0,0
+1,333,Alabama,2021,Playoff Committee Rankings,SEC,2,2,1,88.111,92.31,6
+2,130,Michigan,2021,Playoff Committee Rankings,Big Ten,3,4,5,84.344,92.31,4
+3,61,Georgia,2021,Playoff Committee Rankings,SEC,1,1,3,95.683,92.31,5
+4,2132,Cincinnati,2021,Playoff Committee Rankings,American Athletic,6,10,54,82.123,100.0,1
+5,87,Notre Dame,2021,Playoff Committee Rankings,FBS Independents,10,6,43,75.258,91.67,2
+6,194,Ohio State,2021,Playoff Committee Rankings,Big Ten,8,3,27,86.705,83.33,5
+7,239,Baylor,2021,Playoff Committee Rankings,Big 12,7,15,25,75.994,84.61999999999999,4
+8,145,Ole Miss,2021,Playoff Committee Rankings,SEC,12,18,19,72.083,83.33,3
+9,197,Oklahoma State,2021,Playoff Committee Rankings,Big 12,4,7,18,79.45,84.61999999999999,3
+10,127,Michigan State,2021,Playoff Committee Rankings,Big Ten,5,19,13,74.12,83.33,4
+11,254,Utah,2021,Playoff Committee Rankings,Pac-12,27,11,47,76.747,76.92,2
+12,221,Pittsburgh,2021,Playoff Committee Rankings,ACC,21,12,57,75.237,84.61999999999999,3
+13,252,BYU,2021,Playoff Committee Rankings,FBS Independents,25,40,70,65.61,83.33,1
+14,2483,Oregon,2021,Playoff Committee Rankings,Pac-12,20,30,8,66.258,76.92,1
+15,2294,Iowa,2021,Playoff Committee Rankings,Big Ten,16,32,23,65.621,76.92,4
+16,201,Oklahoma,2021,Playoff Committee Rankings,Big 12,9,5,40,76.795,83.33,3
+17,154,Wake Forest,2021,Playoff Committee Rankings,ACC,15,22,45,72.281,76.92,1
+18,152,NC State,2021,Playoff Committee Rankings,ACC,23,16,63,73.063,75.0,1
+19,228,Clemson,2021,Playoff Committee Rankings,ACC,13,8,16,71.489,75.0,1
+20,248,Houston,2021,Playoff Committee Rankings,American Athletic,17,37,78,65.858,84.61999999999999,0
+21,8,Arkansas,2021,Playoff Committee Rankings,SEC,14,21,2,70.233,66.67,2
+22,96,Kentucky,2021,Playoff Committee Rankings,SEC,19,28,32,67.703,75.0,0
+23,309,Louisiana,2021,Playoff Committee Rankings,Sun Belt,11,48,101,60.444,92.31,0
+24,21,San Diego State,2021,Playoff Committee Rankings,Mountain West,24,72,102,55.145,84.61999999999999,1
+25,245,Texas A&M,2021,Playoff Committee Rankings,SEC,29,14,52,72.065,66.67,2
+1,61,Georgia,2022,AP Top 25,SEC,1,1,8,93.511,100.0,4
+2,130,Michigan,2022,AP Top 25,Big Ten,3,4,28,85.085,100.0,3
+3,2628,TCU,2022,AP Top 25,Big 12,2,13,4,80.5,92.31,5
+4,194,Ohio State,2022,AP Top 25,Big Ten,6,3,15,88.337,91.67,3
+5,333,Alabama,2022,AP Top 25,SEC,4,2,9,89.526,83.33,3
+6,2633,Tennessee,2022,AP Top 25,SEC,5,5,7,84.959,83.33,3
+7,254,Utah,2022,AP Top 25,Pac-12,19,8,41,79.905,76.92,3
+8,30,USC,2022,AP Top 25,Pac-12,11,16,35,77.414,84.61999999999999,3
+9,213,Penn State,2022,AP Top 25,Big Ten,7,6,20,82.964,83.33,1
+10,228,Clemson,2022,AP Top 25,ACC,14,9,42,74.958,84.61999999999999,2
+11,2306,Kansas State,2022,AP Top 25,Big 12,12,12,11,77.392,76.92,4
+12,264,Washington,2022,AP Top 25,Pac-12,9,20,60,73.944,83.33,2
+13,52,Florida State,2022,AP Top 25,ACC,16,11,50,78.613,75.0,2
+14,2655,Tulane,2022,AP Top 25,American Athletic,10,25,65,72.309,84.61999999999999,1
+15,2483,Oregon,2022,AP Top 25,Pac-12,13,14,23,78.17,75.0,2
+16,99,LSU,2022,AP Top 25,SEC,8,10,2,78.295,69.23,3
+17,204,Oregon State,2022,AP Top 25,Pac-12,17,19,52,76.446,75.0,1
+18,26,UCLA,2022,AP Top 25,Pac-12,29,27,64,65.594,75.0,2
+19,87,Notre Dame,2022,AP Top 25,FBS Independents,20,17,33,69.601,66.67,1
+20,2579,South Carolina,2022,AP Top 25,SEC,23,49,13,61.258,66.67,2
+21,251,Texas,2022,AP Top 25,Big 12,21,7,24,79.1,66.67,3
+22,2636,UTSA,2022,AP Top 25,Conference USA,26,59,77,57.46,84.61999999999999,0
+23,2653,Troy,2022,AP Top 25,Sun Belt,18,63,92,59.594,84.61999999999999,0
+24,344,Mississippi State,2022,AP Top 25,SEC,15,15,5,75.362,66.67,1
+25,152,NC State,2022,AP Top 25,ACC,33,39,53,61.626,66.67,2
+1,61,Georgia,2022,Playoff Committee Rankings,SEC,1,1,8,93.511,100.0,4
+2,130,Michigan,2022,Playoff Committee Rankings,Big Ten,3,4,28,85.085,100.0,3
+3,2628,TCU,2022,Playoff Committee Rankings,Big 12,2,13,4,80.5,92.31,5
+4,194,Ohio State,2022,Playoff Committee Rankings,Big Ten,6,3,15,88.337,91.67,3
+5,333,Alabama,2022,Playoff Committee Rankings,SEC,4,2,9,89.526,83.33,3
+6,2633,Tennessee,2022,Playoff Committee Rankings,SEC,5,5,7,84.959,83.33,3
+7,228,Clemson,2022,Playoff Committee Rankings,ACC,14,9,42,74.958,84.61999999999999,2
+8,254,Utah,2022,Playoff Committee Rankings,Pac-12,19,8,41,79.905,76.92,3
+9,2306,Kansas State,2022,Playoff Committee Rankings,Big 12,12,12,11,77.392,76.92,4
+10,30,USC,2022,Playoff Committee Rankings,Pac-12,11,16,35,77.414,84.61999999999999,3
+11,213,Penn State,2022,Playoff Committee Rankings,Big Ten,7,6,20,82.964,83.33,1
+12,264,Washington,2022,Playoff Committee Rankings,Pac-12,9,20,60,73.944,83.33,2
+13,52,Florida State,2022,Playoff Committee Rankings,ACC,16,11,50,78.613,75.0,2
+14,204,Oregon State,2022,Playoff Committee Rankings,Pac-12,17,19,52,76.446,75.0,1
+15,2483,Oregon,2022,Playoff Committee Rankings,Pac-12,13,14,23,78.17,75.0,2
+16,2655,Tulane,2022,Playoff Committee Rankings,American Athletic,10,25,65,72.309,84.61999999999999,1
+17,99,LSU,2022,Playoff Committee Rankings,SEC,8,10,2,78.295,69.23,3
+18,26,UCLA,2022,Playoff Committee Rankings,Pac-12,29,27,64,65.594,75.0,2
+19,2579,South Carolina,2022,Playoff Committee Rankings,SEC,23,49,13,61.258,66.67,2
+20,251,Texas,2022,Playoff Committee Rankings,Big 12,21,7,24,79.1,66.67,3
+21,87,Notre Dame,2022,Playoff Committee Rankings,FBS Independents,20,17,33,69.601,66.67,1
+22,344,Mississippi State,2022,Playoff Committee Rankings,SEC,15,15,5,75.362,66.67,1
+23,152,NC State,2022,Playoff Committee Rankings,ACC,33,39,53,61.626,66.67,2
+24,2653,Troy,2022,Playoff Committee Rankings,Sun Belt,18,63,92,59.594,84.61999999999999,0
+25,2636,UTSA,2022,Playoff Committee Rankings,Conference USA,26,59,77,57.46,84.61999999999999,0
+1,130,Michigan,2023,AP Top 25,Big Ten,2,1,33,94.395,100.0,2
+2,264,Washington,2023,AP Top 25,Pac-12,1,13,11,82.666,100.0,6
+3,251,Texas,2023,AP Top 25,Big 12,5,7,13,86.583,92.31,4
+4,52,Florida State,2023,AP Top 25,ACC,3,11,55,83.68,100.0,4
+5,333,Alabama,2023,AP Top 25,SEC,4,5,5,84.968,92.31,6
+6,61,Georgia,2023,AP Top 25,SEC,7,6,37,87.417,92.31,4
+7,194,Ohio State,2023,AP Top 25,Big Ten,6,2,7,89.569,91.67,2
+8,2483,Oregon,2023,AP Top 25,Pac-12,10,4,52,90.094,84.61999999999999,3
+9,142,Missouri,2023,AP Top 25,SEC,9,16,34,78.168,83.33,2
+10,213,Penn State,2023,AP Top 25,Big Ten,11,3,32,85.731,83.33,0
+11,145,Ole Miss,2023,AP Top 25,SEC,8,15,6,75.391,83.33,3
+12,201,Oklahoma,2023,AP Top 25,Big 12,12,8,54,84.142,83.33,4
+13,99,LSU,2023,AP Top 25,SEC,13,9,10,81.345,75.0,3
+14,12,Arizona,2023,AP Top 25,Pac-12,24,22,72,73.172,75.0,2
+15,87,Notre Dame,2023,AP Top 25,FBS Independents,17,10,48,83.947,75.0,1
+16,97,Louisville,2023,AP Top 25,ACC,16,23,53,72.759,76.92,2
+17,2567,SMU,2023,AP Top 25,American Athletic,19,20,76,78.195,84.61999999999999,0
+18,2335,Liberty,2023,AP Top 25,Conference USA,14,49,133,67.732,100.0,0
+19,152,NC State,2023,AP Top 25,ACC,21,36,65,65.952,75.0,3
+20,2294,Iowa,2023,AP Top 25,Big Ten,15,41,21,61.244,76.92,0
+21,204,Oregon State,2023,AP Top 25,Pac-12,31,18,45,79.392,66.67,1
+22,197,Oklahoma State,2023,AP Top 25,Big 12,20,40,26,58.317,69.23,3
+23,2655,Tulane,2023,AP Top 25,American Athletic,25,51,98,60.759,84.61999999999999,0
+24,256,James Madison,2023,AP Top 25,Sun Belt,18,37,119,67.614,91.67,0
+25,2633,Tennessee,2023,AP Top 25,SEC,23,17,16,72.034,66.67,1
+1,130,Michigan,2023,Playoff Committee Rankings,Big Ten,2,1,33,94.395,100.0,2
+2,264,Washington,2023,Playoff Committee Rankings,Pac-12,1,13,11,82.666,100.0,6
+3,251,Texas,2023,Playoff Committee Rankings,Big 12,5,7,13,86.583,92.31,4
+4,333,Alabama,2023,Playoff Committee Rankings,SEC,4,5,5,84.968,92.31,6
+5,61,Georgia,2023,Playoff Committee Rankings,SEC,7,6,37,87.417,92.31,4
+5,52,Florida State,2023,Playoff Committee Rankings,ACC,3,11,55,83.68,100.0,4
+7,194,Ohio State,2023,Playoff Committee Rankings,Big Ten,6,2,7,89.569,91.67,2
+8,2483,Oregon,2023,Playoff Committee Rankings,Pac-12,10,4,52,90.094,84.61999999999999,3
+9,142,Missouri,2023,Playoff Committee Rankings,SEC,9,16,34,78.168,83.33,2
+10,213,Penn State,2023,Playoff Committee Rankings,Big Ten,11,3,32,85.731,83.33,0
+11,145,Ole Miss,2023,Playoff Committee Rankings,SEC,8,15,6,75.391,83.33,3
+12,201,Oklahoma,2023,Playoff Committee Rankings,Big 12,12,8,54,84.142,83.33,4
+13,99,LSU,2023,Playoff Committee Rankings,SEC,13,9,10,81.345,75.0,3
+14,12,Arizona,2023,Playoff Committee Rankings,Pac-12,24,22,72,73.172,75.0,2
+15,97,Louisville,2023,Playoff Committee Rankings,ACC,16,23,53,72.759,76.92,2
+16,87,Notre Dame,2023,Playoff Committee Rankings,FBS Independents,17,10,48,83.947,75.0,1
+17,2294,Iowa,2023,Playoff Committee Rankings,Big Ten,15,41,21,61.244,76.92,0
+18,152,NC State,2023,Playoff Committee Rankings,ACC,21,36,65,65.952,75.0,3
+19,204,Oregon State,2023,Playoff Committee Rankings,Pac-12,31,18,45,79.392,66.67,1
+20,197,Oklahoma State,2023,Playoff Committee Rankings,Big 12,20,40,26,58.317,69.23,3
+21,2633,Tennessee,2023,Playoff Committee Rankings,SEC,23,17,16,72.034,66.67,1
+22,228,Clemson,2023,Playoff Committee Rankings,ACC,27,19,51,72.489,66.67,2
+23,2335,Liberty,2023,Playoff Committee Rankings,Conference USA,14,49,133,67.732,100.0,0
+24,2567,SMU,2023,Playoff Committee Rankings,American Athletic,19,20,76,78.195,84.61999999999999,0
+25,2306,Kansas State,2023,Playoff Committee Rankings,Big 12,26,12,39,79.849,66.67,3
+1,2483,Oregon,2024,AP Top 25,Big Ten,1,6,34,85.854,100.0,4
+2,61,Georgia,2024,AP Top 25,SEC,2,5,1,82.861,84.61999999999999,6
+3,87,Notre Dame,2024,AP Top 25,FBS Independents,4,2,58,88.314,91.67,3
+4,251,Texas,2024,AP Top 25,SEC,3,1,21,88.25,84.61999999999999,4
+5,213,Penn State,2024,AP Top 25,Big Ten,5,9,29,81.11,84.61999999999999,1
+6,194,Ohio State,2024,AP Top 25,Big Ten,6,3,27,87.333,83.33,3
+7,2633,Tennessee,2024,AP Top 25,SEC,7,7,30,83.706,83.33,3
+8,68,Boise State,2024,AP Top 25,Mountain West,10,25,81,75.687,92.31,0
+9,84,Indiana,2024,AP Top 25,Big Ten,8,10,68,83.71,91.67,1
+10,9,Arizona State,2024,AP Top 25,Big 12,13,22,62,78.233,84.61999999999999,2
+11,333,Alabama,2024,AP Top 25,SEC,9,4,16,85.057,75.0,5
+12,2567,SMU,2024,AP Top 25,ACC,15,13,60,78.712,84.61999999999999,1
+13,228,Clemson,2024,AP Top 25,ACC,21,15,35,79.193,76.92,1
+14,2579,South Carolina,2024,AP Top 25,SEC,11,14,15,76.206,75.0,4
+15,2390,Miami,2024,AP Top 25,ACC,14,11,55,77.097,83.33,2
+16,145,Ole Miss,2024,AP Top 25,SEC,18,8,33,84.235,75.0,3
+17,252,BYU,2024,AP Top 25,Big 12,12,32,42,74.278,83.33,2
+18,66,Iowa State,2024,AP Top 25,Big 12,23,28,57,66.812,76.92,2
+19,349,Army,2024,AP Top 25,American Athletic,16,44,94,75.619,84.61999999999999,1
+20,38,Colorado,2024,AP Top 25,Big 12,26,19,73,74.938,75.0,0
+21,356,Illinois,2024,AP Top 25,Big Ten,22,45,32,63.81,75.0,1
+22,183,Syracuse,2024,AP Top 25,ACC,27,53,72,59.911,75.0,1
+23,142,Missouri,2024,AP Top 25,SEC,19,20,28,68.028,75.0,2
+24,2439,UNLV,2024,AP Top 25,Mountain West,36,42,88,71.232,76.92,0
+25,235,Memphis,2024,AP Top 25,American Athletic,33,62,114,54.221,83.33,1
+1,2483,Oregon,2024,Playoff Committee Rankings,Big Ten,1,6,34,85.854,100.0,4
+2,61,Georgia,2024,Playoff Committee Rankings,SEC,2,5,1,82.861,84.61999999999999,6
+3,251,Texas,2024,Playoff Committee Rankings,SEC,3,1,21,88.25,84.61999999999999,4
+4,213,Penn State,2024,Playoff Committee Rankings,Big Ten,5,9,29,81.11,84.61999999999999,1
+5,87,Notre Dame,2024,Playoff Committee Rankings,FBS Independents,4,2,58,88.314,91.67,3
+6,194,Ohio State,2024,Playoff Committee Rankings,Big Ten,6,3,27,87.333,83.33,3
+7,2633,Tennessee,2024,Playoff Committee Rankings,SEC,7,7,30,83.706,83.33,3
+8,84,Indiana,2024,Playoff Committee Rankings,Big Ten,8,10,68,83.71,91.67,1
+9,68,Boise State,2024,Playoff Committee Rankings,Mountain West,10,25,81,75.687,92.31,0
+10,2567,SMU,2024,Playoff Committee Rankings,ACC,15,13,60,78.712,84.61999999999999,1
+11,333,Alabama,2024,Playoff Committee Rankings,SEC,9,4,16,85.057,75.0,5
+12,9,Arizona State,2024,Playoff Committee Rankings,Big 12,13,22,62,78.233,84.61999999999999,2
+13,2390,Miami,2024,Playoff Committee Rankings,ACC,14,11,55,77.097,83.33,2
+14,145,Ole Miss,2024,Playoff Committee Rankings,SEC,18,8,33,84.235,75.0,3
+15,2579,South Carolina,2024,Playoff Committee Rankings,SEC,11,14,15,76.206,75.0,4
+16,228,Clemson,2024,Playoff Committee Rankings,ACC,21,15,35,79.193,76.92,1
+17,252,BYU,2024,Playoff Committee Rankings,Big 12,12,32,42,74.278,83.33,2
+18,66,Iowa State,2024,Playoff Committee Rankings,Big 12,23,28,57,66.812,76.92,2
+19,142,Missouri,2024,Playoff Committee Rankings,SEC,19,20,28,68.028,75.0,2
+20,356,Illinois,2024,Playoff Committee Rankings,Big Ten,22,45,32,63.81,75.0,1
+21,183,Syracuse,2024,Playoff Committee Rankings,ACC,27,53,72,59.911,75.0,1
+22,349,Army,2024,Playoff Committee Rankings,American Athletic,16,44,94,75.619,84.61999999999999,1
+23,38,Colorado,2024,Playoff Committee Rankings,Big 12,26,19,73,74.938,75.0,0
+24,2439,UNLV,2024,Playoff Committee Rankings,Mountain West,36,42,88,71.232,76.92,0
+25,235,Memphis,2024,Playoff Committee Rankings,American Athletic,33,62,114,54.221,83.33,1
+1,84,Indiana,2025,AP Top 25,Big Ten,1,1,10,95.162,100.0,5
+2,61,Georgia,2025,AP Top 25,SEC,5,7,17,83.305,92.31,5
+3,194,Ohio State,2025,AP Top 25,Big Ten,4,2,20,92.368,92.31,5
+4,2641,Texas Tech,2025,AP Top 25,Big 12,11,6,46,91.349,92.31,3
+5,2483,Oregon,2025,AP Top 25,Big Ten,2,4,6,91.153,91.67,4
+6,145,Ole Miss,2025,AP Top 25,SEC,6,9,31,79.58,91.67,2
+7,245,Texas A&M,2025,AP Top 25,SEC,7,12,18,80.58,91.67,4
+8,201,Oklahoma,2025,AP Top 25,SEC,12,15,14,78.901,83.33,6
+9,87,Notre Dame,2025,AP Top 25,FBS Independents,13,3,47,91.24,83.33,1
+10,2390,Miami,2025,AP Top 25,ACC,3,5,7,86.42,83.33,2
+11,333,Alabama,2025,AP Top 25,SEC,9,10,2,80.557,76.92,6
+12,252,BYU,2025,AP Top 25,Big 12,8,17,29,80.814,84.61999999999999,2
+13,238,Vanderbilt,2025,AP Top 25,SEC,14,14,28,82.712,83.33,4
+14,251,Texas,2025,AP Top 25,SEC,10,11,9,78.654,75.0,3
+15,254,Utah,2025,AP Top 25,Big 12,15,8,60,84.26,83.33,0
+16,30,USC,2025,AP Top 25,Big Ten,20,13,30,78.395,75.0,2
+17,2655,Tulane,2025,AP Top 25,American Athletic,22,54,65,62.994,84.61999999999999,0
+18,130,Michigan,2025,AP Top 25,Big Ten,19,20,24,73.509,75.0,1
+19,256,James Madison,2025,AP Top 25,Sun Belt,21,27,82,68.089,92.31,0
+20,258,Virginia,2025,AP Top 25,ACC,23,36,76,67.362,76.92,1
+21,12,Arizona,2025,AP Top 25,Big 12,33,29,63,70.892,75.0,0
+22,2426,Navy,2025,AP Top 25,American Athletic,17,68,75,57.983,83.33,1
+23,249,North Texas,2025,AP Top 25,American Athletic,26,41,109,69.575,84.61999999999999,0
+24,59,Georgia Tech,2025,AP Top 25,ACC,31,40,59,64.682,75.0,0
+25,142,Missouri,2025,AP Top 25,SEC,29,22,32,69.838,66.67,1
+1,84,Indiana,2025,Playoff Committee Rankings,Big Ten,1,1,10,95.162,100.0,5
+2,194,Ohio State,2025,Playoff Committee Rankings,Big Ten,4,2,20,92.368,92.31,5
+3,61,Georgia,2025,Playoff Committee Rankings,SEC,5,7,17,83.305,92.31,5
+4,2641,Texas Tech,2025,Playoff Committee Rankings,Big 12,11,6,46,91.349,92.31,3
+5,2483,Oregon,2025,Playoff Committee Rankings,Big Ten,2,4,6,91.153,91.67,4
+6,145,Ole Miss,2025,Playoff Committee Rankings,SEC,6,9,31,79.58,91.67,2
+7,245,Texas A&M,2025,Playoff Committee Rankings,SEC,7,12,18,80.58,91.67,4
+8,201,Oklahoma,2025,Playoff Committee Rankings,SEC,12,15,14,78.901,83.33,6
+9,333,Alabama,2025,Playoff Committee Rankings,SEC,9,10,2,80.557,76.92,6
+10,2390,Miami,2025,Playoff Committee Rankings,ACC,3,5,7,86.42,83.33,2
+11,87,Notre Dame,2025,Playoff Committee Rankings,FBS Independents,13,3,47,91.24,83.33,1
+12,252,BYU,2025,Playoff Committee Rankings,Big 12,8,17,29,80.814,84.61999999999999,2
+13,251,Texas,2025,Playoff Committee Rankings,SEC,10,11,9,78.654,75.0,3
+14,238,Vanderbilt,2025,Playoff Committee Rankings,SEC,14,14,28,82.712,83.33,4
+15,254,Utah,2025,Playoff Committee Rankings,Big 12,15,8,60,84.26,83.33,0
+16,30,USC,2025,Playoff Committee Rankings,Big Ten,20,13,30,78.395,75.0,2
+17,12,Arizona,2025,Playoff Committee Rankings,Big 12,33,29,63,70.892,75.0,0
+18,130,Michigan,2025,Playoff Committee Rankings,Big Ten,19,20,24,73.509,75.0,1
+19,258,Virginia,2025,Playoff Committee Rankings,ACC,23,36,76,67.362,76.92,1
+20,2655,Tulane,2025,Playoff Committee Rankings,American Athletic,22,54,65,62.994,84.61999999999999,0
+21,248,Houston,2025,Playoff Committee Rankings,Big 12,24,50,70,61.621,75.0,1
+22,59,Georgia Tech,2025,Playoff Committee Rankings,ACC,31,40,59,64.682,75.0,0
+23,2294,Iowa,2025,Playoff Committee Rankings,Big Ten,16,18,16,79.077,66.67,1
+24,256,James Madison,2025,Playoff Committee Rankings,Sun Belt,21,27,82,68.089,92.31,0
+25,249,North Texas,2025,Playoff Committee Rankings,American Athletic,26,41,109,69.575,84.61999999999999,0
+1,61,Georgia,2026,AP Top 25,SEC,2,1,18,93.944,92.31,6
+2,254,Utah,2026,AP Top 25,Big 12,1,10,54,83.462,100.0,4
+3,87,Notre Dame,2026,AP Top 25,FBS Independents,5,2,58,91.52,91.67,2
+4,154,Wake Forest,2026,AP Top 25,ACC,3,7,49,87.596,92.31,3
+5,251,Texas,2026,AP Top 25,SEC,4,4,1,84.91,76.92,5
+6,2390,Miami,2026,AP Top 25,ACC,6,5,31,85.082,84.61999999999999,2
+7,2633,Tennessee,2026,AP Top 25,SEC,7,12,23,82.477,83.33,3
+8,84,Indiana,2026,AP Top 25,Big Ten,9,8,51,81.214,84.61999999999999,3
+9,2641,Texas Tech,2026,AP Top 25,Big 12,11,14,55,74.701,84.61999999999999,3
+10,252,BYU,2026,AP Top 25,Big 12,8,16,42,79.178,83.33,2
+11,2294,Iowa,2026,AP Top 25,Big Ten,10,15,44,81.019,83.33,3
+12,30,USC,2026,AP Top 25,Big Ten,13,17,21,77.181,75.0,2
+13,333,Alabama,2026,AP Top 25,SEC,12,6,17,85.324,75.0,1
+14,12,Arizona,2026,AP Top 25,Big 12,23,22,56,73.886,75.0,0
+15,26,UCLA,2026,AP Top 25,Big Ten,20,33,50,71.831,76.92,2
+16,248,Houston,2026,AP Top 25,Big 12,21,26,47,71.58,75.0,1
+17,201,Oklahoma,2026,AP Top 25,SEC,17,19,5,72.385,66.67,4
+18,57,Florida,2026,AP Top 25,SEC,19,21,8,73.509,66.67,3
+19,264,Washington,2026,AP Top 25,Big Ten,24,35,27,64.783,66.67,3
+20,2483,Oregon,2026,AP Top 25,Big Ten,22,11,19,79.575,66.67,4
+21,68,Boise State,2026,AP Top 25,Pac-12,27,37,86,66.019,84.61999999999999,0
+22,194,Ohio State,2026,AP Top 25,Big Ten,18,3,6,83.89,66.67,3
+23,2,Auburn,2026,AP Top 25,SEC,14,25,3,71.238,66.67,2
+24,145,Ole Miss,2026,AP Top 25,SEC,15,13,4,79.037,66.67,4
+25,167,New Mexico,2026,AP Top 25,Mountain West,35,43,104,65.813,84.61999999999999,0
+1,61,Georgia,2026,Playoff Committee Rankings,SEC,2,1,18,93.944,92.31,6
+2,254,Utah,2026,Playoff Committee Rankings,Big 12,1,10,54,83.462,100.0,4
+3,87,Notre Dame,2026,Playoff Committee Rankings,FBS Independents,5,2,58,91.52,91.67,2
+4,154,Wake Forest,2026,Playoff Committee Rankings,ACC,3,7,49,87.596,92.31,3
+5,251,Texas,2026,Playoff Committee Rankings,SEC,4,4,1,84.91,76.92,5
+6,2633,Tennessee,2026,Playoff Committee Rankings,SEC,7,12,23,82.477,83.33,3
+7,2390,Miami,2026,Playoff Committee Rankings,ACC,6,5,31,85.082,84.61999999999999,2
+8,252,BYU,2026,Playoff Committee Rankings,Big 12,8,16,42,79.178,83.33,2
+9,84,Indiana,2026,Playoff Committee Rankings,Big Ten,9,8,51,81.214,84.61999999999999,3
+10,2641,Texas Tech,2026,Playoff Committee Rankings,Big 12,11,14,55,74.701,84.61999999999999,3
+11,2294,Iowa,2026,Playoff Committee Rankings,Big Ten,10,15,44,81.019,83.33,3
+12,30,USC,2026,Playoff Committee Rankings,Big Ten,13,17,21,77.181,75.0,2
+13,333,Alabama,2026,Playoff Committee Rankings,SEC,12,6,17,85.324,75.0,1
+14,201,Oklahoma,2026,Playoff Committee Rankings,SEC,17,19,5,72.385,66.67,4
+15,26,UCLA,2026,Playoff Committee Rankings,Big Ten,20,33,50,71.831,76.92,2
+16,12,Arizona,2026,Playoff Committee Rankings,Big 12,23,22,56,73.886,75.0,0
+17,2483,Oregon,2026,Playoff Committee Rankings,Big Ten,22,11,19,79.575,66.67,4
+18,248,Houston,2026,Playoff Committee Rankings,Big 12,21,26,47,71.58,75.0,1
+19,57,Florida,2026,Playoff Committee Rankings,SEC,19,21,8,73.509,66.67,3
+20,194,Ohio State,2026,Playoff Committee Rankings,Big Ten,18,3,6,83.89,66.67,3
+21,145,Ole Miss,2026,Playoff Committee Rankings,SEC,15,13,4,79.037,66.67,4
+22,264,Washington,2026,Playoff Committee Rankings,Big Ten,24,35,27,64.783,66.67,3
+23,2,Auburn,2026,Playoff Committee Rankings,SEC,14,25,3,71.238,66.67,2
+24,96,Kentucky,2026,Playoff Committee Rankings,SEC,16,34,9,69.829,66.67,3
+25,275,Wisconsin,2026,Playoff Committee Rankings,Big Ten,29,29,41,71.241,66.67,2

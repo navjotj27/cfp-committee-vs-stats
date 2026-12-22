@@ -1,0 +1,77 @@
+committeeRank,seed,qualificationReason,conferenceChampion,id,school,conference,season
+1.0,1,CFP selection committee selection; conference champion,True,333,Alabama,SEC,2014
+2.0,2,CFP selection committee selection; conference champion,True,2483,Oregon,Pac-12,2014
+3.0,3,CFP selection committee selection; conference champion,True,52,Florida State,ACC,2014
+4.0,4,CFP selection committee selection; conference champion,True,194,Ohio State,Big Ten,2014
+1.0,1,CFP selection committee selection; conference champion,True,228,Clemson,ACC,2015
+2.0,2,CFP selection committee selection; conference champion,True,333,Alabama,SEC,2015
+3.0,3,CFP selection committee selection; conference champion,True,127,Michigan State,Big Ten,2015
+4.0,4,CFP selection committee selection; conference champion,True,201,Oklahoma,Big 12,2015
+1.0,1,CFP selection committee selection; conference champion,True,333,Alabama,SEC,2016
+2.0,2,CFP selection committee selection; conference champion,True,228,Clemson,ACC,2016
+3.0,3,CFP selection committee at-large selection,False,194,Ohio State,Big Ten,2016
+4.0,4,CFP selection committee selection; conference champion,True,264,Washington,Pac-12,2016
+1.0,1,CFP selection committee selection; conference champion,True,228,Clemson,ACC,2017
+2.0,2,CFP selection committee selection; conference champion,True,201,Oklahoma,Big 12,2017
+3.0,3,CFP selection committee selection; conference champion,True,61,Georgia,SEC,2017
+4.0,4,CFP selection committee at-large selection,False,333,Alabama,SEC,2017
+1.0,1,CFP selection committee selection; conference champion,True,333,Alabama,SEC,2018
+2.0,2,CFP selection committee selection; conference champion,True,228,Clemson,ACC,2018
+3.0,3,CFP selection committee at-large selection,False,87,Notre Dame,FBS Independents,2018
+4.0,4,CFP selection committee selection; conference champion,True,201,Oklahoma,Big 12,2018
+1.0,1,CFP selection committee selection; conference champion,True,99,LSU,SEC,2019
+2.0,2,CFP selection committee selection; conference champion,True,194,Ohio State,Big Ten,2019
+3.0,3,CFP selection committee selection; conference champion,True,228,Clemson,ACC,2019
+4.0,4,CFP selection committee selection; conference champion,True,201,Oklahoma,Big 12,2019
+1.0,1,CFP selection committee selection; conference champion,True,333,Alabama,SEC,2020
+2.0,2,CFP selection committee selection; conference champion,True,228,Clemson,ACC,2020
+3.0,3,CFP selection committee selection; conference champion,True,194,Ohio State,Big Ten,2020
+4.0,4,CFP selection committee at-large selection,False,87,Notre Dame,ACC,2020
+1.0,1,CFP selection committee selection; conference champion,True,333,Alabama,SEC,2021
+2.0,2,CFP selection committee selection; conference champion,True,130,Michigan,Big Ten,2021
+3.0,3,CFP selection committee at-large selection,False,61,Georgia,SEC,2021
+4.0,4,CFP selection committee selection; conference champion,True,2132,Cincinnati,American Athletic,2021
+1.0,1,CFP selection committee selection; conference champion,True,61,Georgia,SEC,2022
+2.0,2,CFP selection committee selection; conference champion,True,130,Michigan,Big Ten,2022
+3.0,3,CFP selection committee at-large selection,False,2628,TCU,Big 12,2022
+4.0,4,CFP selection committee at-large selection,False,194,Ohio State,Big Ten,2022
+1.0,1,CFP selection committee selection; conference champion,True,130,Michigan,Big Ten,2023
+2.0,2,CFP selection committee selection; conference champion,True,264,Washington,Pac-12,2023
+3.0,3,CFP selection committee selection; conference champion,True,251,Texas,Big 12,2023
+4.0,4,CFP selection committee selection; conference champion,True,333,Alabama,SEC,2023
+1.0,1,Conference champion automatic qualifier,True,2483,Oregon,Big Ten,2024
+2.0,2,Conference champion automatic qualifier,True,61,Georgia,SEC,2024
+9.0,3,Conference champion automatic qualifier,True,68,Boise State,Mountain West,2024
+12.0,4,Conference champion automatic qualifier,True,9,Arizona State,Big 12,2024
+3.0,5,CFP selection committee at-large selection,False,251,Texas,SEC,2024
+4.0,6,CFP selection committee at-large selection,False,213,Penn State,Big Ten,2024
+5.0,7,CFP selection committee at-large selection,False,87,Notre Dame,FBS Independents,2024
+6.0,8,CFP selection committee at-large selection,False,194,Ohio State,Big Ten,2024
+7.0,9,CFP selection committee at-large selection,False,2633,Tennessee,SEC,2024
+8.0,10,CFP selection committee at-large selection,False,84,Indiana,Big Ten,2024
+10.0,11,CFP selection committee at-large selection,False,2567,SMU,ACC,2024
+16.0,12,Conference champion automatic qualifier,True,228,Clemson,ACC,2024
+1.0,1,Conference champion automatic qualifier,True,84,Indiana,Big Ten,2025
+2.0,2,CFP selection committee at-large selection,False,194,Ohio State,Big Ten,2025
+3.0,3,Conference champion automatic qualifier,True,61,Georgia,SEC,2025
+4.0,4,Conference champion automatic qualifier,True,2641,Texas Tech,Big 12,2025
+5.0,5,CFP selection committee at-large selection,False,2483,Oregon,Big Ten,2025
+6.0,6,CFP selection committee at-large selection,False,145,Ole Miss,SEC,2025
+7.0,7,CFP selection committee at-large selection,False,245,Texas A&M,SEC,2025
+8.0,8,CFP selection committee at-large selection,False,201,Oklahoma,SEC,2025
+9.0,9,CFP selection committee at-large selection,False,333,Alabama,SEC,2025
+10.0,10,CFP selection committee at-large selection,False,2390,Miami,ACC,2025
+20.0,11,Conference champion automatic qualifier,True,2655,Tulane,American Athletic,2025
+24.0,12,Conference champion automatic qualifier,True,256,James Madison,Sun Belt,2025
+1.0,1,SEC champion,True,61,Georgia,SEC,2026
+2.0,2,Big 12 champion,True,254,Utah,Big 12,2026
+3.0,3,Notre Dame ranked in the final CFP top 12,False,87,Notre Dame,FBS Independents,2026
+4.0,4,ACC champion,True,154,Wake Forest,ACC,2026
+5.0,5,,False,251,Texas,SEC,2026
+6.0,6,,False,2633,Tennessee,SEC,2026
+7.0,7,,False,2390,Miami,ACC,2026
+8.0,8,,False,252,BYU,Big 12,2026
+9.0,9,Big Ten champion,True,84,Indiana,Big Ten,2026
+10.0,10,,False,2641,Texas Tech,Big 12,2026
+11.0,11,,False,2294,Iowa,Big Ten,2026
+,12,Highest-ranked Group of Six team,True,68,Boise State,Pac-12,2026
